@@ -1,0 +1,260 @@
+{
+  "C": {
+    "name": "Bilieux",
+    "alt": "colérique",
+    "adjective": "bilieux",
+    "reaction": "Impression prompte, vive et durable.",
+    "summary": "L'impression saisit vite et fortement, la réaction suit aussitôt, et l'impression demeure : le souvenir suffit à la raviver. C'est le tempérament de l'action soutenue, de l'ambition et de la volonté.",
+    "portrait": [
+      {
+        "title": "Sensibilité",
+        "text": "Vous êtes atteint vite et fort par ce qui vous arrive, surtout par ce qui contrarie vos desseins. L'émotion ne se disperse pas : elle se ramasse en énergie et se fixe sur un but. Les sentiments tendres vous sont moins familiers ; vous montrez peu ce que vous éprouvez, hormis l'impatience ou l'irritation."
+      },
+      {
+        "title": "Intelligence, mémoire, imagination",
+        "text": "L'esprit est net, pratique, tourné vers ce qu'il y a à faire plutôt que vers la spéculation. Vous saisissez d'un coup d'œil l'essentiel d'une situation, quitte à n'en voir qu'un côté. L'attention se concentre aisément sur un seul objet. La mémoire retient les faits, et retient aussi les torts."
+      },
+      {
+        "title": "Volonté et action",
+        "text": "La volonté est le trait saillant : résolue, tenace, stimulée par l'obstacle. L'inaction vous pèse ; un projet achevé en appelle un autre. Vous décidez vite et tenez ce que vous avez décidé — parfois trop vite, et parfois trop longtemps : la hâte et l'obstination sont l'envers de cette force."
+      },
+      {
+        "title": "Relations",
+        "text": "Vous prenez naturellement l'ascendant et vous supportez mal d'être commandé sans raison donnée. On peut compter sur vous. Mais vous pouvez paraître dur, peu attentif à la peine d'autrui, impatient devant la lenteur ou la faiblesse ; votre parole, brève et tranchante, blesse plus que vous ne le croyez."
+      }
+    ],
+    "qualities": [
+      "Énergie, goût de l'effort et constance dans l'entreprise.",
+      "Volonté ferme, que les difficultés affermissent au lieu de l'abattre.",
+      "Esprit clair et puissance de concentration.",
+      "Magnanimité : attrait pour ce qui est grand, répugnance pour ce qui est bas.",
+      "Aptitude à conduire, organiser, porter une responsabilité.",
+      "Endurance à la peine et à la douleur ; discrétion sûre."
+    ],
+    "inclinations": [
+      "Orgueil : haute idée de soi, confiance excessive en ses propres forces, peine à demander conseil ou secours.",
+      "Colère vive et durable ; rancune ; parole dure.",
+      "Obstination : difficulté à revenir sur une décision ou à reconnaître un tort.",
+      "Ambition de dominer ; impatience, voire mépris, envers les moins prompts.",
+      "Dureté : peu de compassion spontanée.",
+      "Précipitation dans le choix des moyens ; dissimulation plutôt qu'aveu d'un échec."
+    ],
+    "formation": {
+      "principle": "Ne pas éteindre cette énergie, mais lui donner une fin élevée et la soumettre. Hock résume : l'orgueil est le malheur du bilieux, l'humilité son salut. Tanquerey demande de modérer l'ardeur et, surtout, de tourner la passion vers le bien.",
+      "virtues": [
+        "Humilité",
+        "Douceur",
+        "Miséricorde et compassion",
+        "Docilité au conseil",
+        "Prudence contre la précipitation"
+      ],
+      "exercises": [
+        "Se donner une grande pensée directrice, simple et durable, et y ramener ses entreprises.",
+        "Demander chaque jour l'aide de Dieu, et s'exercer à demander conseil aux hommes : c'est l'acte qui coûte le plus à ce tempérament.",
+        "Prendre l'orgueil et la colère pour matière de l'examen particulier, sur une longue durée.",
+        "Se regarder comme un instrument et un serviteur ; accepter de bon cœur les humiliations qui se présentent.",
+        "Avant d'agir sous le coup de l'irritation, laisser retomber l'émotion ; s'interdire de répondre à chaud.",
+        "S'imposer un acte délibéré d'attention envers les plus faibles, les plus lents, les malades.",
+        "Dévotion au Cœur doux et humble de Jésus."
+      ]
+    },
+    "sources": "Hock, ch. II ; Bruehl, I ; Tanquerey, Synopsis II §117 c, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V-VI."
+  },
+  "S": {
+    "name": "Sanguin",
+    "alt": "",
+    "adjective": "sanguin",
+    "reaction": "Impression prompte et vive, mais brève.",
+    "summary": "L'impression saisit vite et vivement, la réaction est immédiate, mais rien ne dure : une impression nouvelle chasse la précédente et le souvenir ne ravive guère l'émotion. C'est le tempérament de la vivacité, de la bonne humeur et de la mobilité.",
+    "portrait": [
+      {
+        "title": "Sensibilité",
+        "text": "Tout vous touche, vite et visiblement ; peu de choses vous marquent longtemps. Vous passez aisément d'un état à l'autre, et vous revenez de vous-même à la bonne humeur. La colère peut éclater, mais elle tombe aussitôt et ne laisse pas de rancune."
+      },
+      {
+        "title": "Intelligence, mémoire, imagination",
+        "text": "L'esprit est alerte, les sens en éveil : vous voyez tout, remarquez les détails, apprenez vite. L'imagination est vive et colore les choses en rose. Le revers est la surface : l'intérêt se déplace avant que le sujet soit possédé, et le retour sur soi ne vous est pas naturel."
+      },
+      {
+        "title": "Volonté et action",
+        "text": "L'élan est facile, la durée difficile. Vous vous enthousiasmez, promettez, commencez de bon cœur ; puis l'intérêt retombe. Vous comptez sur le succès et mesurez mal les obstacles. Ce qui demande un renoncement prolongé des sens vous coûte beaucoup."
+      },
+      {
+        "title": "Relations",
+        "text": "Vous êtes d'un abord facile, cordial, communicatif ; vous égayez la compagnie et vous vous accommodez de presque tout le monde. Vous êtes docile, franc, sans entêtement. On vous reprochera plutôt la légèreté : trop parler, mal garder une confidence, vous laisser gagner par la flatterie ou par la préférence du moment."
+      }
+    ],
+    "qualities": [
+      "Gaieté, optimisme, facilité à se relever après un revers.",
+      "Bienveillance, serviabilité, compassion prompte.",
+      "Franchise et simplicité ; aisance à s'ouvrir et à reconnaître ses torts.",
+      "Docilité : l'obéissance et la correction sont reçues sans amertume.",
+      "Absence de rancune.",
+      "Souplesse : s'adapte aux personnes, aux lieux, aux changements."
+    ],
+    "inclinations": [
+      "Superficialité : se contenter d'une vue rapide et partielle.",
+      "Inconstance dans les résolutions, le travail, les amitiés.",
+      "Vanité et complaisance en soi ; sensibilité à la louange.",
+      "Recherche du plaisir, de la compagnie, de la distraction ; peine à mortifier les sens.",
+      "Jugements hâtifs, réglés par la sympathie ou l'antipathie.",
+      "Dissipation dans la prière ; attachement aux consolations sensibles."
+    ],
+    "formation": {
+      "principle": "Donner de la profondeur et de la suite. Hock résume : la superficialité est le malheur du sanguin, la réflexion son salut. Tanquerey demande qu'il fasse toutes choses avec plus de délibération et de constance, de peur qu'une ardeur passagère ne l'engage au-delà de ses forces.",
+      "virtues": [
+        "Constance et persévérance",
+        "Tempérance et garde des sens",
+        "Recueillement",
+        "Prudence dans le jugement",
+        "Humilité contre la vanité"
+      ],
+      "exercises": [
+        "Réserver chaque jour un temps de réflexion : méditation, lecture suivie, examen de conscience.",
+        "Avant de s'engager, considérer une à une les difficultés ; ne pas promettre sur l'impression du moment.",
+        "Achever ce qui est commencé avant d'entreprendre autre chose.",
+        "S'imposer chaque jour une petite privation des sens — regard, parole, table.",
+        "Tenir un règlement de vie simple et s'y soumettre : il supplée à la constance qui manque.",
+        "Accepter sans se décourager les temps de sécheresse dans la prière : ils purifient l'attache au sentiment.",
+        "Choisir avec soin ses fréquentations et un conseiller sûr, puisque l'influence s'exerce si aisément."
+      ]
+    },
+    "sources": "Hock, ch. III ; Bruehl, II ; Tanquerey, Synopsis II §117 a, §118 ; Précis, app. II ; Aumann, ch. 6."
+  },
+  "M": {
+    "name": "Mélancolique",
+    "alt": "",
+    "adjective": "mélancolique",
+    "reaction": "Impression lente à venir, mais profonde et durable.",
+    "summary": "L'impression est d'abord faible et la réaction tarde ; mais elle s'enfonce, s'approfondit à chaque répétition et finit par ne plus se laisser déloger. C'est le tempérament de la réflexion, de l'intériorité et de la gravité.",
+    "portrait": [
+      {
+        "title": "Sensibilité",
+        "text": "Vous paraissez d'abord peu touché ; c'est après coup, parfois le lendemain, que la chose prend tout son poids. Ce qui vous a atteint reste et se ranime au souvenir. L'intérieur est intense quand l'extérieur demeure calme : on vous croit souvent moins ému que vous ne l'êtes. Il y a en vous un fond de sérieux, parfois de tristesse."
+      },
+      {
+        "title": "Intelligence, mémoire, imagination",
+        "text": "Vous aimez réfléchir, remonter aux causes, considérer le passé et l'avenir ; une explication rapide ne vous contente pas. Vous êtes volontiers absorbé, distrait des choses extérieures. L'imagination grossit les difficultés et les torts reçus, et vous porte à voir d'abord le côté sombre."
+      },
+      {
+        "title": "Volonté et action",
+        "text": "Vous ne manquez ni de volonté ni de ressources, mais de courage pour commencer. Vous délibérez longtemps, différez, craignez de mal faire ; l'occasion passe. Devant l'obstacle vient la tentation d'abandonner. Quand vous avez le temps et la paix, votre travail est soigné, sûr, approfondi."
+      },
+      {
+        "title": "Relations",
+        "text": "Réservé, lent à lier connaissance, vous avez peu d'amis et vous y tenez. Vous souhaiteriez vous confier et n'y parvenez pas aisément. Vous compatissez profondément à la peine d'autrui. Mais un mot dur vous ferme, la défiance vient vite, et l'offense répétée laisse une aversion tenace. Vous redoutez moins de n'être pas honoré que d'être humilié."
+      }
+    ],
+    "qualities": [
+      "Profondeur de la réflexion ; sérieux devant la vie.",
+      "Goût du silence, de la prière intérieure, des choses éternelles.",
+      "Compassion vraie et désir de soulager.",
+      "Fidélité dans l'attachement ; constance dans ce qui a été mûrement embrassé.",
+      "Travail soigné et consciencieux.",
+      "Conseil prudent et désintéressé."
+    ],
+    "inclinations": [
+      "Tristesse, découragement, vue sombre des choses.",
+      "Irrésolution et remise à plus tard ; pusillanimité devant ce qui est nouveau ou pénible.",
+      "Défiance, soupçon, susceptibilité.",
+      "Ressentiment durable ; aversion pour ceux qui ont blessé.",
+      "Repli sur soi, rumination, attention excessive aux défauts d'autrui.",
+      "Crainte de l'humiliation prise pour de l'humilité ; scrupule."
+    ],
+    "formation": {
+      "principle": "Appuyer cette âme sur la confiance et la mettre en mouvement. Hock donne deux piliers : la confiance en Dieu et l'amour de la Croix. Tanquerey demande qu'on console le mélancolique, de peur qu'il ne soit accablé par la tristesse ; Aumann, qu'on l'amène à des résolutions fermes.",
+      "virtues": [
+        "Espérance et confiance en Dieu",
+        "Force et magnanimité",
+        "Patience dans l'épreuve",
+        "Charité fraternelle contre la défiance",
+        "Simplicité et ouverture"
+      ],
+      "exercises": [
+        "Méditer souvent la Providence et la bonté du Père ; dévotion à la Passion.",
+        "Dans les heures sombres, se redire : « ce n'est pas si grave que je l'imagine ; je vois les choses trop en noir ».",
+        "Résister dès le premier mouvement à l'aversion, à la défiance, au découragement, avant qu'ils ne prennent racine.",
+        "Se tenir occupé, de préférence par un travail extérieur et régulier, pour ne pas laisser de place à la rumination.",
+        "Fixer un terme à ses délibérations, décider, et s'y tenir sans y revenir.",
+        "S'ouvrir à un directeur ou à un ami prudent, et s'en remettre à son jugement quand le sien se trouble.",
+        "Cesser de s'occuper des défauts d'autrui et de vouloir que tout aille selon son gré (sainte Thérèse, citée par Hock)."
+      ]
+    },
+    "sources": "Hock, ch. IV ; Bruehl, II ; Tanquerey, Synopsis II §117 b, §118 ; Précis, app. II ; Aumann, ch. 6."
+  },
+  "P": {
+    "name": "Flegmatique",
+    "alt": "lymphatique",
+    "adjective": "flegmatique",
+    "reaction": "Impression faible, lente et passagère.",
+    "summary": "L'impression touche peu, la réaction est faible ou manque, et ce qui a été ressenti s'efface vite. C'est le tempérament du calme, de l'égalité d'humeur et de la mesure.",
+    "portrait": [
+      {
+        "title": "Sensibilité",
+        "text": "Peu de choses vous émeuvent vraiment, et rien ne vous trouble longtemps : l'offense, l'échec, la contrariété glissent. Votre humeur est égale. Ce calme n'est pas l'absence de cœur — Aumann note que le flegmatique a bon cœur, mais paraît froid."
+      },
+      {
+        "title": "Intelligence, mémoire, imagination",
+        "text": "Le jugement est posé, sobre, pratique, précisément parce que la passion ne le trouble pas. L'imagination est peu active. Vous êtes à l'aise dans ce qui demande patience et méthode plus qu'invention. Ce qui se passe autour de vous vous intéresse médiocrement."
+      },
+      {
+        "title": "Volonté et action",
+        "text": "Vous êtes lent à vous mettre en train et porté au repos ; mais une fois à l'ouvrage vous avancez du même pas, sans à-coups. Vous contournez les difficultés plutôt que de les attaquer. Vous n'aspirez pas spontanément à de grandes choses. Les auteurs se séparent ici : Hock souligne l'inertie, Tanquerey la force tranquille et la constance de ceux qu'il nomme « flegmatiques déterminés »."
+      },
+      {
+        "title": "Relations",
+        "text": "Vous êtes d'un commerce facile : vous ne vous offensez guère, ne vous emportez pas, ne gardez pas rancune. Vous êtes réservé, peu démonstratif, et l'on peut vous croire indifférent. Vous résistez bien à l'entraînement comme à la pression — au point d'être parfois difficile à ébranler."
+      }
+    ],
+    "qualities": [
+      "Égalité d'humeur et sang-froid, y compris dans l'urgence.",
+      "Jugement calme, bon sens, mesure.",
+      "Patience ; régularité dans un travail de longue haleine.",
+      "Douceur de commerce : supporte les torts sans aigreur.",
+      "Sobriété des désirs : demande peu à la vie.",
+      "Solidité : ne se laisse ni entraîner ni séduire aisément."
+    ],
+    "inclinations": [
+      "Paresse, attachement aux aises, à la table, au repos.",
+      "Négligence des devoirs par simple inertie ; occasions perdues à force de différer.",
+      "Absence d'ambition, même pour le bien ; contentement d'une vertu médiocre.",
+      "Indifférence aux personnes et aux choses, pouvant aller jusqu'à l'égoïsme tranquille.",
+      "Difficulté à se laisser toucher par un motif, un avis, un reproche.",
+      "Faiblesse devant l'occasion, faute de réaction."
+    ],
+    "formation": {
+      "principle": "Éveiller, puis régler. Tanquerey demande qu'on stimule le flegmatique, de peur qu'il ne s'engourdisse ; Aumann, qu'on lui donne des convictions profondes et qu'il exige de lui-même des efforts méthodiques et constants : il avancera lentement, mais loin.",
+      "virtues": [
+        "Diligence et zèle",
+        "Force",
+        "Magnanimité",
+        "Tempérance",
+        "Charité active"
+      ],
+      "exercises": [
+        "Se former quelques convictions fortes et les entretenir par une lecture ou une méditation régulière.",
+        "Se proposer un idéal élevé et précis, et s'y référer pour juger sa journée.",
+        "Tenir un règlement de vie détaillé : lever, travail, prière à heures fixes.",
+        "Se fixer chaque jour un effort modeste mais déterminé, et le faire sans le remettre.",
+        "Accepter des responsabilités pratiques dont d'autres dépendent : elles tirent de l'inertie mieux que les exhortations.",
+        "S'imposer des privations régulières dans le boire, le manger, le sommeil.",
+        "Faire le premier pas vers autrui : un service, une marque d'attention par jour."
+      ]
+    },
+    "sources": "Hock, ch. V ; Bruehl, II ; Tanquerey, Synopsis II §117 d, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V."
+  },
+  "combinations": {
+    "CS": "Bilieux tempéré de sanguin. L'impression est prompte comme chez le bilieux, mais moins durable. L'orgueil se mêle de vanité ; la colère et l'obstination sont moins fortes. Hock y voit une combinaison très heureuse : l'énergie y gagne de l'aménité.",
+    "SC": "Sanguin affermi de bilieux. L'impression ne s'efface pas aussi vite que chez le sanguin pur, sans pénétrer aussi avant que chez le bilieux. La légèreté, la dispersion et le bavardage sont tempérés par le sérieux et la stabilité du bilieux.",
+    "CM": "Deux tempéraments graves et passionnés se rencontrent : l'énergie, la fierté et la colère du bilieux, avec la réserve, la profondeur et la tristesse du mélancolique. Hock avertit que cette combinaison demande beaucoup de maîtrise de soi pour garder la paix intérieure et ne pas peser sur l'entourage ; bien conduite, elle joint la profondeur à la force.",
+    "MC": "Mélancolique affermi de bilieux. La profondeur et l'intériorité dominent, mais la volonté est plus résolue et l'obstacle abat moins. Le risque est l'addition du ressentiment durable et de la raideur : Hock demande ici une maîtrise de soi particulière.",
+    "MS": "Mélancolique adouci de sanguin. L'impression dure moins que chez le mélancolique pur ; le sanguin apporte de la souplesse, de la cordialité, de la gaieté. Ce sont, dit Hock, ces personnes au cœur tendre qui ne supportent pas de faire de la peine et sont vite touchées — mais qui fléchissent là où il faudrait de l'énergie.",
+    "SM": "Sanguin nuancé de mélancolique. Le fond reste mobile et léger, mais une sensibilité plus tendre et quelque retour sur soi s'y ajoutent. La faiblesse commune demeure le manque d'énergie quand il faut tenir.",
+    "MP": "Mélancolique apaisé de flegmatique. La pente sombre, la rumination et la susceptibilité sont atténuées par le calme du flegmatique. Hock note que ces personnes réussissent mieux dans la vie commune que le mélancolique pur, ne s'offensent pas facilement et font des travailleurs contents et réguliers.",
+    "PM": "Flegmatique approfondi de mélancolique. Le calme domine, mais les impressions pénètrent davantage et la réflexion est plus présente. Régularité et sérieux ; le risque commun est la passivité.",
+    "SP": "Sanguin posé de flegmatique. Hock ne décrit pas cette combinaison ; les deux tempéraments ont en commun la brièveté de l'impression et l'absence de passion profonde. L'humeur est aimable et sans rancune ; la suite dans l'effort manque des deux côtés.",
+    "PS": "Flegmatique animé de sanguin. Combinaison non décrite par Hock. Le calme et l'égalité dominent, avec plus de liant et de bonne humeur ; ni l'un ni l'autre tempérament ne porte à l'effort prolongé ni aux grandes aspirations.",
+    "CP": "Combinaison inhabituelle : ces deux tempéraments s'opposent sur les deux critères fondamentaux. Les auteurs ne la décrivent pas. Elle peut correspondre à une volonté forte qui s'exerce froidement (les « flegmatiques déterminés » de Tanquerey), ou à un caractère acquis qui recouvre le tempérament : Hock rappelle que saint Ignace, bilieux de nature, passait pour flegmatique.",
+    "PC": "Combinaison inhabituelle : ces deux tempéraments s'opposent sur les deux critères fondamentaux. Elle peut correspondre au flegmatique « déterminé » de Tanquerey — lent à l'action, mais ferme et méthodique — ou à un tempérament plus vif discipliné par l'habitude."
+  }
+}

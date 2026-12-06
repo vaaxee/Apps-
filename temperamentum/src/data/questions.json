@@ -1,0 +1,1756 @@
+{
+ "version": "1.0.0",
+ "temperaments": [
+  "C",
+  "S",
+  "M",
+  "P"
+ ],
+ "domains": [
+  {
+   "id": "reactions",
+   "label": "Réactions spontanées"
+  },
+  {
+   "id": "colere",
+   "label": "Colère et contrariétés"
+  },
+  {
+   "id": "joie",
+   "label": "Joie et enthousiasme"
+  },
+  {
+   "id": "relations",
+   "label": "Relations et attachements"
+  },
+  {
+   "id": "travail",
+   "label": "Travail et persévérance"
+  },
+  {
+   "id": "decisions",
+   "label": "Décisions et obstacles"
+  },
+  {
+   "id": "interieur",
+   "label": "Vie intérieure, mémoire, imagination"
+  },
+  {
+   "id": "quotidien",
+   "label": "Habitudes et vie quotidienne"
+  },
+  {
+   "id": "contexte",
+   "label": "Pour situer vos réponses"
+  }
+ ],
+ "scale": [
+  {
+   "value": -2,
+   "label": "Presque jamais"
+  },
+  {
+   "value": -1,
+   "label": "Rarement"
+  },
+  {
+   "value": 0,
+   "label": "Parfois"
+  },
+  {
+   "value": 1,
+   "label": "Souvent"
+  },
+  {
+   "value": 2,
+   "label": "Presque toujours"
+  }
+ ],
+ "items": [
+  {
+   "id": "r01",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Quand une nouvelle me touche, je réagis sur-le-champ, avant d'avoir réfléchi.",
+   "weights": {
+    "C": 2,
+    "S": 2,
+    "M": -2,
+    "P": -2
+   },
+   "criterion": "rapidité",
+   "source": "Hock I.II-III (question 1-2) ; Bruehl I (quick/slow)",
+   "rationale": "Critère fondamental : promptitude de la réaction. Sépare les tempéraments prompts (bilieux, sanguin) des lents (mélancolique, flegmatique)."
+  },
+  {
+   "id": "r02",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Il me faut du temps pour sentir pleinement ce qu'un événement me fait ; l'effet vient après coup, parfois le lendemain.",
+   "weights": {
+    "C": -1,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "rapidité / profondeur",
+   "source": "Hock I.III (offense ressentie « quelques heures plus tard ») ; IV.I",
+   "rationale": "Réaction différée mais réelle : marque propre du mélancolique, à distinguer de l'absence de réaction du flegmatique."
+  },
+  {
+   "id": "r03",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Une forte émotion d'hier est encore vive en moi aujourd'hui dès que j'y repense.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 2,
+    "P": -2
+   },
+   "criterion": "durée",
+   "source": "Hock I.II (question 3) ; Aumann, ch. 6 (durée de l'impression)",
+   "rationale": "Critère fondamental : durée de l'impression. Sépare bilieux et mélancolique (impression durable) de sanguin et flegmatique (impression fugitive)."
+  },
+  {
+   "id": "r04",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Peu de choses parviennent réellement à m'émouvoir.",
+   "weights": {
+    "C": -1,
+    "S": -1,
+    "M": -1,
+    "P": 2
+   },
+   "criterion": "intensité",
+   "source": "Hock V.I ; Aumann (flegmatique « rarement ému ») ; Tanquerey, Précis, app. II (« sang-froid »)",
+   "rationale": "Faible excitabilité générale. Le mélancolique, dont la première impression est faible mais la suite profonde, est noté en sens contraire."
+  },
+  {
+   "id": "r05",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Mes émotions se lisent aussitôt sur mon visage ou dans mes paroles.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "expression extérieure",
+   "source": "Hock VII (traits : sanguin « emotions readily expressed » ; bilieux « not freely expressed, except anger »)",
+   "rationale": "Mesure l'expression et non l'intensité : évite de confondre émotion vive et émotion visible."
+  },
+  {
+   "id": "r06",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Il m'arrive d'être profondément remué intérieurement sans que personne autour de moi ne s'en aperçoive.",
+   "weights": {
+    "C": 0,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "intérieur / extérieur",
+   "source": "Hock IV.II.1 ; Snowden cité par Bruehl II (« outward passivity but inward intensity »)",
+   "rationale": "Contre-épreuve de r05 : intensité intérieure sans manifestation, trait mélancolique."
+  },
+  {
+   "id": "r07",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Je passe facilement du rire à la contrariété, ou l'inverse, dans la même heure.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "mobilité",
+   "source": "Hock III.II.2 ; Tanquerey, Synopsis II §117 a ; Précis app. II (« volatile »)",
+   "rationale": "Mobilité affective : trait distinctif du sanguin."
+  },
+  {
+   "id": "r08",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Mon humeur reste à peu près égale d'un jour à l'autre, quoi qu'il arrive.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": -1,
+    "P": 2
+   },
+   "criterion": "mobilité (inversée)",
+   "source": "Hock VII (flegmatique : « constancy of mood ») ; Snowden cité par Bruehl II",
+   "rationale": "Item inversé de r07 ; constance d'humeur du flegmatique."
+  },
+  {
+   "id": "r09",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Une impression nouvelle chasse vite la précédente.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": -2,
+    "P": 0
+   },
+   "criterion": "durée / mobilité",
+   "source": "Hock III.II.1-2 (« new impressions have already captured his attention »)",
+   "rationale": "Brièveté de l'impression par remplacement : sanguin. Le flegmatique reçoit peu d'impressions nouvelles (poids nul)."
+  },
+  {
+   "id": "r10",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Une impression répétée s'enfonce en moi un peu plus à chaque fois, jusqu'à devenir difficile à déloger.",
+   "weights": {
+    "C": 1,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "profondeur",
+   "source": "Hock IV.I (image du pieu enfoncé à coups répétés) ; Aumann (« after repeated impressions »)",
+   "rationale": "Approfondissement par répétition : mécanisme que Hock donne comme clef du mélancolique."
+  },
+  {
+   "id": "r11",
+   "type": "likert",
+   "domain": "reactions",
+   "text": "Devant un événement inattendu, mon premier mouvement est d'attendre et d'observer.",
+   "weights": {
+    "C": -2,
+    "S": -2,
+    "M": 2,
+    "P": 2
+   },
+   "criterion": "rapidité (inversée)",
+   "source": "Hock I.II (question 2 : « remain calm and wait »)",
+   "rationale": "Item inversé de r01 ; sert aussi de contrôle de cohérence."
+  },
+  {
+   "id": "k01",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Lorsqu'on me blesse, je riposte aussitôt, par un mot ou par un geste.",
+   "weights": {
+    "C": 2,
+    "S": 1,
+    "M": -2,
+    "P": -2
+   },
+   "criterion": "rapidité de la riposte",
+   "source": "Hock I.III (« oppose an insult immediately ») ; II.II.2",
+   "rationale": "Épreuve de l'offense, que Hock tient pour le moyen le plus pratique de discernement."
+  },
+  {
+   "id": "k02",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Une offense me laisse d'abord sans voix ; les mots justes ne me viennent que plus tard.",
+   "weights": {
+    "C": -2,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "réaction intérieure différée",
+   "source": "Hock I.III (« do not find the right words nor the courage for a reply »)",
+   "rationale": "Distingue le mélancolique du bilieux parmi ceux qui gardent l'offense."
+  },
+  {
+   "id": "k03",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Je ne parviens pas à rester fâché plus d'une heure ou deux, même si je l'ai décidé.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": -2,
+    "P": 1
+   },
+   "criterion": "durée",
+   "source": "Hock I.III (« at most an hour or two ») ; III.IV.1 f",
+   "rationale": "Brièveté du ressentiment : sanguin, et secondairement flegmatique."
+  },
+  {
+   "id": "k04",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Longtemps après une offense sérieuse, y repenser me remet dans le même état.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 2,
+    "P": -2
+   },
+   "criterion": "durée / reviviscence",
+   "source": "Hock I.II question 3, I.III ; IV.V.3 c",
+   "rationale": "Reviviscence de l'impression au souvenir. Reprise de r03 dans un autre contexte (contrôle)."
+  },
+  {
+   "id": "s01",
+   "type": "situation",
+   "domain": "colere",
+   "text": "Devant témoins, quelqu'un vous adresse un reproche injuste. Votre mouvement le plus naturel :",
+   "options": [
+    {
+     "id": "s01a",
+     "text": "Je me tais, troublé ; c'est plus tard que j'en ressens toute la morsure.",
+     "temperament": "M"
+    },
+    {
+     "id": "s01b",
+     "text": "Je m'emporte un instant, puis l'incident est clos pour moi avant la fin de la journée.",
+     "temperament": "S"
+    },
+    {
+     "id": "s01c",
+     "text": "Je laisse dire ; cela ne me trouble guère, ni sur le moment ni après.",
+     "temperament": "P"
+    },
+    {
+     "id": "s01d",
+     "text": "Je réponds sur-le-champ, fermement, et l'affaire me reste longtemps sur le cœur.",
+     "temperament": "C"
+    }
+   ],
+   "criterion": "rapidité × durée (offense)",
+   "source": "Hock I.III",
+   "rationale": "Transpose en une seule situation l'arbre de questions de Hock sur l'offense."
+  },
+  {
+   "id": "k05",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Une remarque désobligeante me laisse à peu près indifférent.",
+   "weights": {
+    "C": -2,
+    "S": -1,
+    "M": -2,
+    "P": 2
+   },
+   "criterion": "intensité",
+   "source": "Hock V.III.2 ; Aumann (« not easily irritated by insults »)",
+   "rationale": "Faible réaction à l'offense : flegmatique."
+  },
+  {
+   "id": "k06",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Je passe sans difficulté sur une première offense ; ce sont les offenses répétées qui finissent par me marquer profondément.",
+   "weights": {
+    "C": -1,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "profondeur par répétition",
+   "source": "Hock IV.V.3 c (« the first offense he ignores quite easily »)",
+   "rationale": "Application à l'offense du mécanisme de r10."
+  },
+  {
+   "id": "k07",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Quand on me contredit, je sens monter en moi le besoin d'avoir le dernier mot.",
+   "weights": {
+    "C": 2,
+    "S": 0,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "réaction à l'opposition",
+   "source": "Hock II.II.1 b ; Bruehl I (« brook no interference »)",
+   "rationale": "Réaction énergique à la résistance : bilieux."
+  },
+  {
+   "id": "k08",
+   "type": "likert",
+   "domain": "colere",
+   "text": "Après avoir éclaté, je redeviens vite aimable, sans arrière-pensée.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -2,
+    "P": 0
+   },
+   "criterion": "durée (après éclat)",
+   "source": "Hock III.IV.1 f ; McIntyre cité par Bruehl II (« quick to anger, equally quick to regret »)",
+   "rationale": "Sépare la colère sanguine (feu de paille) de la colère bilieuse (durable)."
+  },
+  {
+   "id": "k09",
+   "type": "likert",
+   "domain": "colere",
+   "text": "J'évite durablement les personnes qui m'ont fait du tort.",
+   "weights": {
+    "C": 1,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "persistance de l'aversion",
+   "source": "Hock I.III ; IV.V.3 c",
+   "rationale": "Persistance de l'aversion, surtout mélancolique ; présente aussi chez le bilieux."
+  },
+  {
+   "id": "j01",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Je m'enthousiasme vite pour une idée ou un projet nouveau.",
+   "weights": {
+    "C": 1,
+    "S": 2,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "excitabilité (joie)",
+   "source": "Hock III.III.5 c ; Bruehl II ; Hock II.I",
+   "rationale": "Promptitude de l'enthousiasme ; commun au sanguin et, à un moindre degré ici, au bilieux."
+  },
+  {
+   "id": "j02",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Mes enthousiasmes retombent aussi vite qu'ils sont venus.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": -1,
+    "P": 0
+   },
+   "criterion": "durée (joie)",
+   "source": "Hock III.III.5 b-c ; Tanquerey, Synopsis II §117 a",
+   "rationale": "Sépare l'enthousiasme sanguin de l'enthousiasme bilieux par la durée."
+  },
+  {
+   "id": "j03",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Je vois spontanément le bon côté d'une situation et je compte que tout s'arrangera.",
+   "weights": {
+    "C": 1,
+    "S": 2,
+    "M": -2,
+    "P": 0
+   },
+   "criterion": "tonalité affective",
+   "source": "Hock III.II.4 ; Snowden cité par Bruehl II",
+   "rationale": "Optimisme natif du sanguin ; assurance du bilieux."
+  },
+  {
+   "id": "j04",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Dans une affaire, je remarque d'abord ce qui risque de mal tourner.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "tonalité affective (inversée)",
+   "source": "Hock IV.V.3 e ; Tanquerey, Précis app. II ; Bruehl II",
+   "rationale": "Item inversé de j03 ; pente mélancolique à voir le côté sombre."
+  },
+  {
+   "id": "s06",
+   "type": "situation",
+   "domain": "joie",
+   "text": "Vous recevez une très bonne nouvelle.",
+   "options": [
+    {
+     "id": "s06a",
+     "text": "J'en suis content, sans agitation ; ma journée continue comme avant.",
+     "temperament": "P"
+    },
+    {
+     "id": "s06b",
+     "text": "Ma joie éclate : j'ai besoin de la partager tout de suite.",
+     "temperament": "S"
+    },
+    {
+     "id": "s06c",
+     "text": "Je m'en réjouis fortement et je pense déjà à ce que je vais en faire.",
+     "temperament": "C"
+    },
+    {
+     "id": "s06d",
+     "text": "Je la savoure en silence ; elle m'occupe intérieurement longtemps.",
+     "temperament": "M"
+    }
+   ],
+   "criterion": "intensité, expression et durée (joie)",
+   "source": "Hock I.II ; III.II ; IV.II.1",
+   "rationale": "Applique les critères de réaction à une impression agréable, non à l'offense seule."
+  },
+  {
+   "id": "j05",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Les plaisirs simples et tranquilles me suffisent ; je ne demande pas beaucoup à la vie.",
+   "weights": {
+    "C": -2,
+    "S": 0,
+    "M": -1,
+    "P": 2
+   },
+   "criterion": "aspiration",
+   "source": "Hock V.III.3 ; V.IV.2",
+   "rationale": "Absence d'ambition du flegmatique, opposée à l'aspiration bilieuse."
+  },
+  {
+   "id": "j06",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Je ne me contente pas de l'ordinaire : il me faut viser quelque chose de grand.",
+   "weights": {
+    "C": 2,
+    "S": -1,
+    "M": 0,
+    "P": -2
+   },
+   "criterion": "aspiration",
+   "source": "Hock II.I ; Tanquerey, Synopsis II §117 c ; Bruehl II (sanguin « satisfied with moderate successes »)",
+   "rationale": "Item inversé de j05 ; aspiration aux grandes choses du bilieux."
+  },
+  {
+   "id": "j07",
+   "type": "likert",
+   "domain": "joie",
+   "text": "La variété m'est nécessaire : la répétition m'ennuie rapidement.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "mobilité des intérêts",
+   "source": "Hock III.II.2 (« loves variety in everything ») ; Snowden cité par Bruehl II (flegmatique)",
+   "rationale": "Mobilité des intérêts : sanguin ; contraire du flegmatique."
+  },
+  {
+   "id": "j08",
+   "type": "likert",
+   "domain": "joie",
+   "text": "Il y a au fond de moi une note de gravité, voire de tristesse, même quand tout va bien.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "tonalité de fond",
+   "source": "Hock IV.II.3 (« a weeping of the heart ») ; Snowden cité par Bruehl II",
+   "rationale": "Fond de gravité du mélancolique, indépendant des circonstances."
+  },
+  {
+   "id": "j09",
+   "type": "likert",
+   "domain": "joie",
+   "text": "J'aime plaisanter, taquiner et amuser la compagnie.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -1,
+    "P": -1
+   },
+   "criterion": "expansion",
+   "source": "Hock III.II.4 ; III.IV.1 b",
+   "rationale": "Vivacité expansive du sanguin."
+  },
+  {
+   "id": "l01",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je lie conversation sans effort avec des inconnus.",
+   "weights": {
+    "C": 1,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "ouverture",
+   "source": "Hock III.IV.1 a ; IV.III.1 ; VII",
+   "rationale": "Facilité de contact : sanguin ; contraire du mélancolique."
+  },
+  {
+   "id": "l02",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je préfère un petit nombre d'amis éprouvés à un large cercle de connaissances.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "sélectivité des attachements",
+   "source": "Hock VII (mélancolique : « narrow range of friends » ; sanguin : « not selective »)",
+   "rationale": "Profondeur contre étendue des attachements."
+  },
+  {
+   "id": "l03",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Dans un groupe, je prends naturellement la direction des choses.",
+   "weights": {
+    "C": 2,
+    "S": -1,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "initiative / ascendant",
+   "source": "Hock II.I.4 ; VII (sanguin : « is a follower ») ; Aumann",
+   "rationale": "Ascendant spontané du bilieux."
+  },
+  {
+   "id": "l04",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je me range volontiers à l'avis des autres plutôt que de défendre le mien.",
+   "weights": {
+    "C": -2,
+    "S": 1,
+    "M": 1,
+    "P": 1
+   },
+   "criterion": "initiative (inversée)",
+   "source": "Hock VII (sanguin et mélancolique : « compliant and yielding ») ; IV.III.2",
+   "rationale": "Item inversé de l03 ; isole le bilieux des trois autres."
+  },
+  {
+   "id": "l05",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je confie difficilement ce que j'ai sur le cœur, même quand j'en éprouve le besoin.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "réserve",
+   "source": "Hock IV.III.1 (« wants to manifest himself, but cannot »)",
+   "rationale": "Réserve subie du mélancolique, opposée à la candeur du sanguin."
+  },
+  {
+   "id": "l06",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Les marques de tendresse et les effusions me mettent mal à l'aise.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": -1,
+    "P": 0
+   },
+   "criterion": "sensibilité tendre",
+   "source": "Hock II.II.4 ; Bruehl I (« little use for sentiment »)",
+   "rationale": "Peu de goût du bilieux pour le sentiment."
+  },
+  {
+   "id": "s04",
+   "type": "situation",
+   "domain": "relations",
+   "text": "Vous arrivez dans une assemblée où vous ne connaissez presque personne.",
+   "options": [
+    {
+     "id": "s04a",
+     "text": "Je repère qui je dois voir ou ce qui m'intéresse, et j'y vais directement.",
+     "temperament": "C"
+    },
+    {
+     "id": "s04b",
+     "text": "Je reste en retrait et j'observe ; je préférerais une conversation à deux.",
+     "temperament": "M"
+    },
+    {
+     "id": "s04c",
+     "text": "Je vais vers les gens et, en un quart d'heure, je cause avec plusieurs.",
+     "temperament": "S"
+    },
+    {
+     "id": "s04d",
+     "text": "Je m'installe tranquillement ; qu'on vienne à moi ou non m'est assez égal.",
+     "temperament": "P"
+    }
+   ],
+   "criterion": "ouverture / réserve",
+   "source": "Hock III.IV.1 a, IV.III.1, VII",
+   "rationale": "Quatre attitudes en société, sans vocabulaire évaluatif."
+  },
+  {
+   "id": "l07",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Le chagrin d'autrui me touche vivement et je cherche aussitôt à consoler.",
+   "weights": {
+    "C": -2,
+    "S": 1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "compassion",
+   "source": "Hock IV.IV.3 ; III.IV.1 d ; Aumann",
+   "rationale": "Compassion vive : mélancolique (profonde) et sanguin (prompte)."
+  },
+  {
+   "id": "l08",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je me méfie facilement : un mot sec suffit à me rendre réservé envers quelqu'un.",
+   "weights": {
+    "C": 0,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "susceptibilité",
+   "source": "Hock I.IV ; IV.V.3 a, d ; Bruehl II",
+   "rationale": "Défiance et susceptibilité du mélancolique."
+  },
+  {
+   "id": "l09",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je supporte mal qu'on fasse les choses moins bien ou moins vite que moi.",
+   "weights": {
+    "C": 2,
+    "S": 0,
+    "M": 0,
+    "P": -2
+   },
+   "criterion": "impatience envers autrui",
+   "source": "Hock II.II.1 d ; Aumann (« impatience with persons who are less talented »)",
+   "rationale": "Impatience du bilieux ; indifférence du flegmatique."
+  },
+  {
+   "id": "l10",
+   "type": "likert",
+   "domain": "relations",
+   "text": "On me dit facile à vivre : je m'accommode de presque tout le monde.",
+   "weights": {
+    "C": -2,
+    "S": 1,
+    "M": -1,
+    "P": 2
+   },
+   "criterion": "accommodement",
+   "source": "Hock I.IV ; III.IV.4 ; V.III.2",
+   "rationale": "Bonne nature du flegmatique, souplesse du sanguin."
+  },
+  {
+   "id": "l11",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Reprendre quelqu'un me coûte : ou bien je me tais trop longtemps, ou bien je le fais maladroitement.",
+   "weights": {
+    "C": -2,
+    "S": -1,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "correction d'autrui",
+   "source": "Hock IV.V.3 f ; III.IV.1 e",
+   "rationale": "Difficulté propre au mélancolique ; le sanguin et le bilieux reprennent sans peine."
+  },
+  {
+   "id": "l12",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je suis sensible aux compliments et j'aime qu'on me remarque.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -1,
+    "P": -1
+   },
+   "criterion": "rapport à l'estime",
+   "source": "Hock III.III.1 ; IV.III.5",
+   "rationale": "Complaisance du sanguin ; le mélancolique redoute plutôt d'être mis en avant."
+  },
+  {
+   "id": "l13",
+   "type": "likert",
+   "domain": "relations",
+   "text": "Je redoute beaucoup plus l'humiliation que je ne recherche les honneurs.",
+   "weights": {
+    "C": -1,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "rapport à l'estime",
+   "source": "Hock IV.III.5 ; III.III.1 (trois formes de l'amour-propre)",
+   "rationale": "Forme mélancolique de l'amour-propre, distincte de l'ambition bilieuse et de la vanité sanguine."
+  },
+  {
+   "id": "t01",
+   "type": "likert",
+   "domain": "travail",
+   "text": "L'inaction me pèse : il me faut toujours une tâche en cours.",
+   "weights": {
+    "C": 2,
+    "S": 0,
+    "M": -1,
+    "P": -2
+   },
+   "criterion": "besoin d'activité",
+   "source": "Hock II.III ; Aumann (« inactivity is repugnant to them »)",
+   "rationale": "Tempérament actif du bilieux ; passivité du flegmatique."
+  },
+  {
+   "id": "t02",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Je commence volontiers beaucoup de choses, mais j'en termine peu.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": 0,
+    "P": -1
+   },
+   "criterion": "persistance (inversée)",
+   "source": "Hock III.III.5 b ; VII (« little perseverance ») ; MacCunn cité par Bruehl II",
+   "rationale": "Inconstance dans l'effort : sanguin."
+  },
+  {
+   "id": "t03",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Une fois lancé, je vais jusqu'au bout, même quand l'intérêt est retombé.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 0,
+    "P": 1
+   },
+   "criterion": "persistance",
+   "source": "Hock II.I.2 ; VII (bilieux et flegmatique : « marked tendency to persevere »)",
+   "rationale": "Item inversé de t02. La persistance n'est pas confondue avec l'intensité : le flegmatique persévère sans ardeur."
+  },
+  {
+   "id": "t04",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Je travaille lentement, mais avec soin et régularité.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 1,
+    "P": 2
+   },
+   "criterion": "rythme de l'action",
+   "source": "Hock V.III.1 ; IV.III.4 ; Aumann ; Tanquerey, Synopsis II §117 d",
+   "rationale": "Lenteur appliquée : flegmatique, et mélancolique à un moindre degré."
+  },
+  {
+   "id": "t05",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Je travaille vite ; la lenteur des choses m'impatiente.",
+   "weights": {
+    "C": 2,
+    "S": 1,
+    "M": -2,
+    "P": -2
+   },
+   "criterion": "rythme de l'action",
+   "source": "Hock II.III (« works quickly and diligently ») ; VII",
+   "rationale": "Item inversé de t04 ; reprise du critère de rapidité dans le travail."
+  },
+  {
+   "id": "s02",
+   "type": "situation",
+   "domain": "travail",
+   "text": "On vous confie un travail long et difficile, sans échéance pressante.",
+   "options": [
+    {
+     "id": "s02a",
+     "text": "Je démarre avec entrain, mais j'ai besoin de nouveauté pour ne pas me lasser.",
+     "temperament": "S"
+    },
+    {
+     "id": "s02b",
+     "text": "Je m'y mets sans hâte et j'avance un peu chaque jour, du même pas.",
+     "temperament": "P"
+    },
+    {
+     "id": "s02c",
+     "text": "Je m'y attaque aussitôt et je n'aime pas m'arrêter avant d'en voir le bout.",
+     "temperament": "C"
+    },
+    {
+     "id": "s02d",
+     "text": "Je réfléchis longuement à la manière de m'y prendre et tarde à commencer, par crainte de mal faire.",
+     "temperament": "M"
+    }
+   ],
+   "criterion": "rapidité × persistance (travail)",
+   "source": "Hock II.III, III.III.5, IV.III.2-4, V.III.1",
+   "rationale": "Sépare quatre rapports à l'effort long."
+  },
+  {
+   "id": "t06",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Sans y être obligé, je choisis d'ordinaire le repos plutôt que l'effort.",
+   "weights": {
+    "C": -2,
+    "S": 0,
+    "M": 0,
+    "P": 2
+   },
+   "criterion": "inclination au repos",
+   "source": "Hock V.II.2 ; V.IV.1",
+   "rationale": "Disposition fondamentale du flegmatique selon Hock."
+  },
+  {
+   "id": "t07",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Un travail de longue patience, sans éclat, ne me rebute pas.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": 1,
+    "P": 2
+   },
+   "criterion": "patience",
+   "source": "Aumann (flegmatique : recherche longue et patiente) ; Hock III.II.1",
+   "rationale": "Patience méthodique, opposée au goût sanguin du travail léger et remarqué."
+  },
+  {
+   "id": "t08",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Je préfère les tâches variées et vivantes à celles qui demandent une longue réflexion.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -2,
+    "P": 0
+   },
+   "criterion": "profondeur de l'application",
+   "source": "Hock III.II.1 ; IV.II.1",
+   "rationale": "Superficialité sanguine contre réflexion mélancolique."
+  },
+  {
+   "id": "t09",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Les détails pratiques m'échappent : je suis souvent absorbé dans mes pensées.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "attention au dehors",
+   "source": "Hock IV.II.2 ; III.II.3 (le sanguin « has an eye for details »)",
+   "rationale": "Absorption intérieure du mélancolique."
+  },
+  {
+   "id": "t10",
+   "type": "likert",
+   "domain": "travail",
+   "text": "On peut compter sur moi pour un effort bref et vif plus que pour un effort prolongé.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -1,
+    "P": -1
+   },
+   "criterion": "persistance (inversée)",
+   "source": "Hock III.III.5 b-c ; Bruehl II",
+   "rationale": "Reprise de t02 sous une autre forme (contrôle)."
+  },
+  {
+   "id": "t11",
+   "type": "likert",
+   "domain": "travail",
+   "text": "Quand je travaille seul, j'avance mieux qu'en équipe.",
+   "weights": {
+    "C": 1,
+    "S": -2,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "sociabilité dans l'action",
+   "source": "Hock VII (mélancolique : « prefers to work alone ») ; II.II.1 c ; VII (sanguin : « prefers group activities »)",
+   "rationale": "Goût du travail solitaire : mélancolique ; aussi bilieux, par confiance en soi."
+  },
+  {
+   "id": "d01",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Je me décide vite, quitte à corriger ensuite.",
+   "weights": {
+    "C": 2,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "rapidité de décision",
+   "source": "Hock VII (« impetuous and impulsive ») ; IV.III.2 ; Garrigou-Lagrange, Trois Âges II, ch. 23 (précipitation)",
+   "rationale": "Promptitude de décision : tempéraments actifs."
+  },
+  {
+   "id": "d02",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Je pèse si longtemps le pour et le contre que l'occasion passe parfois.",
+   "weights": {
+    "C": -2,
+    "S": -1,
+    "M": 2,
+    "P": 1
+   },
+   "criterion": "irrésolution",
+   "source": "Hock IV.III.2 (« a man of missed opportunities ») ; Aumann (flegmatique)",
+   "rationale": "Item inversé de d01 ; irrésolution du mélancolique."
+  },
+  {
+   "id": "d03",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Un obstacle me stimule : il redouble mon énergie.",
+   "weights": {
+    "C": 2,
+    "S": -1,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "réaction à l'obstacle",
+   "source": "Hock II.I.2 ; Aumann",
+   "rationale": "Marque la plus nette du bilieux."
+  },
+  {
+   "id": "d04",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Devant une difficulté, je suis tenté d'abandonner.",
+   "weights": {
+    "C": -2,
+    "S": 1,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "réaction à l'obstacle (inversée)",
+   "source": "Hock IV.III.3 ; questionnaire n° 24 (rapporté au sanguin et au mélancolique)",
+   "rationale": "Item inversé de d03."
+  },
+  {
+   "id": "d05",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Je contourne les difficultés plutôt que de les affronter de front.",
+   "weights": {
+    "C": -2,
+    "S": 0,
+    "M": 0,
+    "P": 2
+   },
+   "criterion": "réaction à l'obstacle",
+   "source": "Aumann (« avoid difficulties rather than attacking them »)",
+   "rationale": "Manière flegmatique devant l'obstacle : ni l'assaut ni le découragement."
+  },
+  {
+   "id": "s03",
+   "type": "situation",
+   "domain": "decisions",
+   "text": "Un projet qui vous tenait à cœur échoue.",
+   "options": [
+    {
+     "id": "s03a",
+     "text": "Je prends la chose calmement ; ce n'était peut-être pas si important.",
+     "temperament": "P"
+    },
+    {
+     "id": "s03b",
+     "text": "Je cherche tout de suite un autre moyen d'arriver au même but.",
+     "temperament": "C"
+    },
+    {
+     "id": "s03c",
+     "text": "J'y repense longtemps et j'en tire une conclusion plutôt sombre.",
+     "temperament": "M"
+    },
+    {
+     "id": "s03d",
+     "text": "Je suis déçu sur le moment, puis je passe à autre chose sans trop y penser.",
+     "temperament": "S"
+    }
+   ],
+   "criterion": "réaction à l'échec",
+   "source": "Hock II.I.2, III.II.4, IV.III.3, V.III.2",
+   "rationale": "Réaction à l'échec : énergie, oubli, abattement, calme."
+  },
+  {
+   "id": "d06",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Quand j'ai arrêté un parti, il est très difficile de m'en faire changer.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 0,
+    "P": 1
+   },
+   "criterion": "fixité de la résolution",
+   "source": "Hock II.II.1 b ; Bruehl II (le flegmatique « will do things his own way »)",
+   "rationale": "Ténacité de la résolution."
+  },
+  {
+   "id": "d07",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Un argument nouveau ou un avis convaincant me fait aisément changer de projet.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": 0,
+    "P": -1
+   },
+   "criterion": "fixité (inversée)",
+   "source": "Hock III.II.2 (« may readily upset the plans »)",
+   "rationale": "Item inversé de d06 (contrôle de cohérence)."
+  },
+  {
+   "id": "d08",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Je me lance sans trop mesurer les difficultés, persuadé que cela réussira.",
+   "weights": {
+    "C": 1,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "prévision des obstacles",
+   "source": "Hock III.III.5 b ; II.I (« imprudent haste »)",
+   "rationale": "Confiance irréfléchie : sanguin, et bilieux par précipitation."
+  },
+  {
+   "id": "d09",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Avant une démarche nouvelle ou désagréable, je me sens pris de crainte et je la retarde.",
+   "weights": {
+    "C": -2,
+    "S": -1,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "appréhension",
+   "source": "Hock IV.III.3 (« pusillanimous and timid »)",
+   "rationale": "Retard par crainte : mélancolique."
+  },
+  {
+   "id": "d10",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Je remets à plus tard par simple inertie, sans inquiétude particulière.",
+   "weights": {
+    "C": -2,
+    "S": 0,
+    "M": -1,
+    "P": 2
+   },
+   "criterion": "inertie",
+   "source": "Hock V.II ; Bruehl II (« native inertia »)",
+   "rationale": "Retard par inertie : flegmatique. Posé à côté de d09 pour ne pas confondre les deux lenteurs."
+  },
+  {
+   "id": "d11",
+   "type": "likert",
+   "domain": "decisions",
+   "text": "Dans le danger ou l'urgence, je garde mon sang-froid.",
+   "weights": {
+    "C": 1,
+    "S": -1,
+    "M": -2,
+    "P": 2
+   },
+   "criterion": "maîtrise dans l'urgence",
+   "source": "Hock V.III.2 ; J. Müller cité par Bruehl I, n. 8 ; Bruehl I (bilieux : « mental poise »)",
+   "rationale": "Calme du flegmatique ; assurance du bilieux ; trouble du mélancolique."
+  },
+  {
+   "id": "s05",
+   "type": "situation",
+   "domain": "decisions",
+   "text": "Il faut prendre rapidement une décision importante.",
+   "options": [
+    {
+     "id": "s05a",
+     "text": "Je voudrais plus de temps ; je crains de me tromper et j'hésite jusqu'au bout.",
+     "temperament": "M"
+    },
+    {
+     "id": "s05b",
+     "text": "Je ne vois pas de raison de me presser ; j'attends volontiers que les choses se précisent.",
+     "temperament": "P"
+    },
+    {
+     "id": "s05c",
+     "text": "Je me décide vite, selon l'impression du moment — quitte à changer d'avis.",
+     "temperament": "S"
+    },
+    {
+     "id": "s05d",
+     "text": "Je tranche, et je m'y tiens.",
+     "temperament": "C"
+    }
+   ],
+   "criterion": "rapidité × fixité (décision)",
+   "source": "Hock II.I, III.II.2, IV.III.2 ; Aumann",
+   "rationale": "Croise promptitude et tenue de la décision."
+  },
+  {
+   "id": "v01",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Je reviens souvent, en pensée, sur des événements anciens.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "mémoire affective",
+   "source": "Hock IV.II.1 (« dwells with pleasure upon the past »)",
+   "rationale": "Tournure rétrospective du mélancolique."
+  },
+  {
+   "id": "v02",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Je rumine longtemps ce qui m'a contrarié.",
+   "weights": {
+    "C": 1,
+    "S": -2,
+    "M": 2,
+    "P": -2
+   },
+   "criterion": "persistance de la préoccupation",
+   "source": "Hock IV.II.1, IV.V.3 e ; I.III",
+   "rationale": "Persistance intérieure ; reprise de k04 dans la vie intérieure."
+  },
+  {
+   "id": "v03",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "J'oublie vite les mauvais moments ; ils ne me laissent guère de trace.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -2,
+    "P": 1
+   },
+   "criterion": "durée (inversée)",
+   "source": "Hock III.IV.4 ; V.I",
+   "rationale": "Item inversé de v02."
+  },
+  {
+   "id": "v04",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Mon imagination grossit les difficultés ou les torts qu'on m'a faits.",
+   "weights": {
+    "C": 0,
+    "S": -1,
+    "M": 2,
+    "P": -2
+   },
+   "criterion": "imagination",
+   "source": "Hock IV.V.3 e ; Bruehl II (« his imagination magnifies everything »)",
+   "rationale": "Rôle de l'imagination chez le mélancolique."
+  },
+  {
+   "id": "v05",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Mon attention se laisse facilement distraire par ce qui se passe autour de moi.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "attention",
+   "source": "Hock III.II.3 ; III.III.5 e",
+   "rationale": "Activité des sens et distraction du sanguin."
+  },
+  {
+   "id": "s07",
+   "type": "situation",
+   "domain": "interieur",
+   "text": "Vous croisez par hasard quelqu'un qui vous a gravement manqué il y a des années.",
+   "options": [
+    {
+     "id": "s07a",
+     "text": "Je l'aborde sans gêne : pour moi, c'est de l'histoire ancienne.",
+     "temperament": "S"
+    },
+    {
+     "id": "s07b",
+     "text": "Le grief se rallume d'un coup, et j'aurais envie de régler la question.",
+     "temperament": "C"
+    },
+    {
+     "id": "s07c",
+     "text": "Cela ne me fait ni chaud ni froid.",
+     "temperament": "P"
+    },
+    {
+     "id": "s07d",
+     "text": "Un malaise ancien remonte ; je préfère l'éviter.",
+     "temperament": "M"
+    }
+   ],
+   "criterion": "reviviscence de l'impression",
+   "source": "Hock I.II question 3 ; IV.V.3 c",
+   "rationale": "Reviviscence au souvenir : troisième question de Hock."
+  },
+  {
+   "id": "v06",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Je me concentre aisément et longtemps sur un seul objet.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 1,
+    "P": 0
+   },
+   "criterion": "attention (inversée)",
+   "source": "Hock II.III (« concentrate his attention upon one point ») ; Aumann",
+   "rationale": "Item inversé de v05 ; puissance de concentration du bilieux."
+  },
+  {
+   "id": "v07",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Je m'inquiète à l'avance de malheurs possibles.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 2,
+    "P": -1
+   },
+   "criterion": "anticipation anxieuse",
+   "source": "Hock VII (« crosses bridges before coming to them ») ; IV.V.3 d",
+   "rationale": "Inquiétude d'anticipation du mélancolique."
+  },
+  {
+   "id": "v08",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Je m'examine peu : rentrer en moi-même ne m'est pas naturel.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -2,
+    "P": 1
+   },
+   "criterion": "intériorité (inversée)",
+   "source": "Hock III.II.3 ; III.III.5 d",
+   "rationale": "Tendance du sanguin vers l'extérieur ; contraire du mélancolique."
+  },
+  {
+   "id": "v09",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "Ce qui se passe autour de moi m'intéresse médiocrement.",
+   "weights": {
+    "C": -1,
+    "S": -2,
+    "M": 0,
+    "P": 2
+   },
+   "criterion": "intérêt pour le dehors",
+   "source": "Hock V.II.1 ; VII (« indifferent to external affairs »)",
+   "rationale": "Première disposition fondamentale du flegmatique selon Hock."
+  },
+  {
+   "id": "v10",
+   "type": "likert",
+   "domain": "interieur",
+   "text": "L'apparence — la mienne et celle des autres, la tenue, l'élégance — retient mon attention.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -1,
+    "P": -1
+   },
+   "criterion": "tendance à l'extérieur",
+   "source": "Hock III.II.3 ; III.III.1",
+   "rationale": "Attrait du sanguin pour l'extérieur."
+  },
+  {
+   "id": "h01",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Mes gestes et ma démarche sont vifs et décidés.",
+   "weights": {
+    "C": 2,
+    "S": 2,
+    "M": -2,
+    "P": -2
+   },
+   "criterion": "rapidité (motricité)",
+   "source": "Hock I.III (démarche) ; VII (« quick and decisive in movements »)",
+   "rationale": "Indice extérieur que Hock retient (la démarche), à l'exclusion des signes physiques qu'il rejette."
+  },
+  {
+   "id": "h02",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "On me dit lent à me mettre en train.",
+   "weights": {
+    "C": -2,
+    "S": -2,
+    "M": 2,
+    "P": 2
+   },
+   "criterion": "rapidité (inversée)",
+   "source": "Hock I.III ; IV.II.4 ; V.II.2",
+   "rationale": "Item inversé de h01, appuyé sur le regard d'autrui."
+  },
+  {
+   "id": "h03",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Je parle beaucoup et de tout.",
+   "weights": {
+    "C": -1,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "parole",
+   "source": "Hock III.II.3 (« talks about everything ») ; I.IV",
+   "rationale": "Loquacité du sanguin."
+  },
+  {
+   "id": "h04",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Je parle peu, brièvement, et je vais droit au fait.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": 0,
+    "P": 1
+   },
+   "criterion": "parole (inversée)",
+   "source": "Hock II.III (« brief and definite ») ; Aumann (flegmatique : parole mesurée)",
+   "rationale": "Item inversé de h03 ; brièveté du bilieux."
+  },
+  {
+   "id": "s08",
+   "type": "situation",
+   "domain": "quotidien",
+   "text": "Une journée entièrement libre s'offre à vous.",
+   "options": [
+    {
+     "id": "s08a",
+     "text": "Je la passe volontiers seul, à lire, réfléchir ou me promener.",
+     "temperament": "M"
+    },
+    {
+     "id": "s08b",
+     "text": "J'en profite pour avancer un projet ; je n'aime pas perdre mon temps.",
+     "temperament": "C"
+    },
+    {
+     "id": "s08c",
+     "text": "Je me repose, sans programme.",
+     "temperament": "P"
+    },
+    {
+     "id": "s08d",
+     "text": "Je cherche de la compagnie, une sortie, quelque chose d'animé.",
+     "temperament": "S"
+    }
+   ],
+   "criterion": "pente spontanée de l'activité",
+   "source": "Hock II.III, III.III.3, IV.II.2, V.II.2",
+   "rationale": "Inclination laissée à elle-même, hors de toute obligation."
+  },
+  {
+   "id": "h05",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Je cherche parfois mes mots et laisse des phrases inachevées, surtout si l'on me presse.",
+   "weights": {
+    "C": -2,
+    "S": -2,
+    "M": 2,
+    "P": 0
+   },
+   "criterion": "parole",
+   "source": "Hock IV.III.4 b",
+   "rationale": "Lenteur de parole du mélancolique, distincte du simple silence."
+  },
+  {
+   "id": "h06",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Une vie réglée, aux habitudes fixes, me convient parfaitement.",
+   "weights": {
+    "C": 0,
+    "S": -2,
+    "M": 0,
+    "P": 2
+   },
+   "criterion": "régularité",
+   "source": "Snowden cité par Bruehl II (« jogs along in traditional grooves ») ; Hock III.V.3",
+   "rationale": "Régularité native du flegmatique ; le sanguin en a besoin mais n'y est pas porté."
+  },
+  {
+   "id": "h07",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Me priver d'un plaisir de table ou d'un confort me coûte beaucoup.",
+   "weights": {
+    "C": -2,
+    "S": 2,
+    "M": 0,
+    "P": 2
+   },
+   "criterion": "rapport aux aises",
+   "source": "Hock III.III.4 ; V.IV.1 ; II.III",
+   "rationale": "Attachement aux aises : sanguin et flegmatique ; le bilieux s'en prive aisément."
+  },
+  {
+   "id": "h08",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Je supporte assez bien la douleur physique ou l'inconfort sans me plaindre.",
+   "weights": {
+    "C": 2,
+    "S": -2,
+    "M": -1,
+    "P": 1
+   },
+   "criterion": "endurance",
+   "source": "Hock II.III (« patient and firm in endurance of physical pains ») ; V.III.2 ; IV.II.4",
+   "rationale": "Endurance du bilieux ; crainte de la souffrance chez le mélancolique."
+  },
+  {
+   "id": "h09",
+   "type": "likert",
+   "domain": "quotidien",
+   "text": "Je m'adapte sans peine aux changements de lieu, d'horaire ou d'entourage.",
+   "weights": {
+    "C": 0,
+    "S": 2,
+    "M": -2,
+    "P": -1
+   },
+   "criterion": "adaptabilité",
+   "source": "Hock VII (sanguin : « welcomes changes ») ; Bruehl II",
+   "rationale": "Souplesse d'adaptation du sanguin."
+  },
+  {
+   "id": "m01",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "acquis",
+   "text": "Avec les années, j'ai dû beaucoup travailler sur moi pour corriger mes premières réactions.",
+   "source": "Hock I.III.2 (S. Ignace, S. François de Sales) ; Tanquerey, Synopsis II §116, §118",
+   "rationale": "Signale un caractère acquis susceptible de masquer le tempérament natif.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m02",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "acquis",
+   "text": "Mes proches diraient que j'étais très différent, enfant ou adolescent, de ce que je parais aujourd'hui.",
+   "source": "Tanquerey, Synopsis II §118 (le tempérament modifié par l'éducation) ; Aumann (formation du caractère)",
+   "rationale": "Même objet que m01, par le regard d'autrui.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m03",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "acquis",
+   "text": "Mon métier ou mon état de vie m'oblige à me comporter autrement que je n'y suis naturellement porté.",
+   "source": "Tanquerey, Synopsis II §119-123 (éducation, habitudes)",
+   "rationale": "Influence de l'habitude et du milieu sur la conduite observable.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m04",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "etat",
+   "text": "Depuis quelques mois, je suis plus fatigué, tendu ou irritable qu'à mon ordinaire.",
+   "source": "Hock I.III.4 (la nervosité obscurcit les signes du tempérament)",
+   "rationale": "État nerveux actuel : motif de prudence dans la lecture du résultat.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m05",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "etat",
+   "text": "Je traverse en ce moment une période d'épreuve, de deuil ou de grand changement.",
+   "source": "Hock I.III.4 ; principe du questionnaire (dispositions habituelles, non état du moment)",
+   "rationale": "Circonstance passagère pouvant colorer les réponses.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m06",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "connaissance",
+   "text": "J'ai eu du mal à répondre à beaucoup de questions : je me connais assez mal sur ces points.",
+   "source": "Hock I.III.3 (connaissance de soi insuffisante)",
+   "rationale": "Hock note que le défaut de connaissance de soi fausse les réponses sans mauvaise foi.",
+   "criterion": "contexte (non noté)"
+  },
+  {
+   "id": "m07",
+   "type": "context",
+   "domain": "contexte",
+   "kind": "habituel",
+   "text": "J'ai répondu d'après ce que je suis habituellement depuis des années, et non d'après mon humeur de ces jours-ci.",
+   "source": "Hock VII (« natural inclination rather than present practice »)",
+   "rationale": "Contrôle de la consigne ; un désaccord invite à refaire l'examen.",
+   "criterion": "contexte (non noté)"
+  }
+ ],
+ "pairs": [
+  {
+   "a": "r03",
+   "b": "k04",
+   "relation": "meme"
+  },
+  {
+   "a": "k04",
+   "b": "v02",
+   "relation": "meme"
+  },
+  {
+   "a": "r01",
+   "b": "d01",
+   "relation": "meme"
+  },
+  {
+   "a": "t02",
+   "b": "t10",
+   "relation": "meme"
+  },
+  {
+   "a": "j02",
+   "b": "t02",
+   "relation": "meme"
+  },
+  {
+   "a": "k03",
+   "b": "v03",
+   "relation": "meme"
+  },
+  {
+   "a": "r01",
+   "b": "h01",
+   "relation": "meme"
+  },
+  {
+   "a": "d02",
+   "b": "d09",
+   "relation": "meme"
+  },
+  {
+   "a": "r01",
+   "b": "r11",
+   "relation": "oppose"
+  },
+  {
+   "a": "r07",
+   "b": "r08",
+   "relation": "oppose"
+  },
+  {
+   "a": "d06",
+   "b": "d07",
+   "relation": "oppose"
+  },
+  {
+   "a": "v02",
+   "b": "v03",
+   "relation": "oppose"
+  },
+  {
+   "a": "t02",
+   "b": "t03",
+   "relation": "oppose"
+  },
+  {
+   "a": "h03",
+   "b": "h04",
+   "relation": "oppose"
+  },
+  {
+   "a": "d01",
+   "b": "d02",
+   "relation": "oppose"
+  },
+  {
+   "a": "j03",
+   "b": "j04",
+   "relation": "oppose"
+  },
+  {
+   "a": "t04",
+   "b": "t05",
+   "relation": "oppose"
+  },
+  {
+   "a": "h01",
+   "b": "h02",
+   "relation": "oppose"
+  },
+  {
+   "a": "v05",
+   "b": "v06",
+   "relation": "oppose"
+  },
+  {
+   "a": "d03",
+   "b": "d04",
+   "relation": "oppose"
+  },
+  {
+   "a": "j05",
+   "b": "j06",
+   "relation": "oppose"
+  },
+  {
+   "a": "l03",
+   "b": "l04",
+   "relation": "oppose"
+  },
+  {
+   "a": "k03",
+   "b": "k04",
+   "relation": "oppose"
+  },
+  {
+   "a": "l01",
+   "b": "l05",
+   "relation": "oppose"
+  }
+ ]
+}
