@@ -407,15 +407,15 @@ def main():
     ctx = [{"id": i, "type": "context", "domain": "contexte", "kind": k, "text": t, "source": s, "rationale": w,
             "criterion": "contexte (non noté)"} for (i, k, t, s, w) in M]
     out = {
-        "version": "1.0.0",
+        "version": "1.1.0",
         "temperaments": ["C", "S", "M", "P"],
         "domains": [{"id": d, "label": l} for d, l in DOMAINS] + [{"id": "contexte", "label": "Pour situer vos réponses"}],
         "scale": [
-            {"value": -2, "label": "Presque jamais"},
-            {"value": -1, "label": "Rarement"},
-            {"value": 0, "label": "Parfois"},
-            {"value": 1, "label": "Souvent"},
-            {"value": 2, "label": "Presque toujours"},
+            {"value": -2, "label": "Pas du tout"},
+            {"value": -1, "label": "Plutôt non"},
+            {"value": 0, "label": "Plus ou moins"},
+            {"value": 1, "label": "Plutôt oui"},
+            {"value": 2, "label": "Tout à fait"},
         ],
         "items": items + ctx,
         "pairs": [{"a": a, "b": b, "relation": r} for a, b, r in PAIRS],

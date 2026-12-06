@@ -4,7 +4,7 @@ Implémentation : `src/engine/score.ts` (TypeScript pur, sans dépendance, sans 
 
 ## 1. Notation
 
-**Énoncé.** La réponse vaut v ∈ {−2, −1, 0, 1, 2} (presque jamais … presque toujours). Chaque énoncé porte un poids w par tempérament (C bilieux, S sanguin, M mélancolique, P flegmatique), entier de −2 à 2. Contribution au tempérament T : v × w_T.
+**Énoncé.** La réponse vaut v ∈ {−2, −1, 0, 1, 2} (pas du tout … tout à fait). Chaque énoncé porte un poids w par tempérament (C bilieux, S sanguin, M mélancolique, P flegmatique), entier de −2 à 2. Contribution au tempérament T : v × w_T.
 
 - |w| = 2 : critère fondamental de réaction, ou trait que la source donne comme caractéristique du tempérament ;
 - |w| = 1 : trait d'appoint, partagé ou moins marqué ;
@@ -76,7 +76,7 @@ Clarté de la dominante : « nette » si s1 − s2 ≥ 15, « moyenne » entre 6
 
 ## 6. Questions de contexte
 
-Moyenne des réponses par groupe ; avertissement si elle atteint 1 (« souvent ») : caractère acquis (m01-m03), état passager (m04-m05), connaissance de soi (m06) ; et si m07 ≤ −1 (consigne non suivie). Ces avertissements **ne modifient pas** les indices : ils qualifient la lecture.
+Moyenne des réponses par groupe ; avertissement si elle atteint 1 (« plutôt oui ») : caractère acquis (m01-m03), état passager (m04-m05), connaissance de soi (m06) ; et si m07 ≤ −1 (consigne non suivie). Ces avertissements **ne modifient pas** les indices : ils qualifient la lecture.
 
 ## 7. Statut des seuils
 

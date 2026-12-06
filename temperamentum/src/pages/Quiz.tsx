@@ -99,8 +99,9 @@ export default function Quiz({ answers, step, onAnswer, onStep, onFinish, onRest
       ) : (
         current === 0 && (
           <p className="note">
-            Répondez d'après votre premier mouvement naturel et ce que vous êtes d'ordinaire depuis des années, non d'après votre humeur du
-            moment ni d'après ce que vous avez corrigé par effort.
+            Pour chaque phrase, dites si elle vous ressemble, de « pas du tout » à « tout à fait ». Répondez d'après votre premier
+            mouvement naturel et ce que vous êtes d'ordinaire depuis des années, non d'après votre humeur du moment ni d'après ce que
+            vous avez corrigé par effort.
           </p>
         )
       )}

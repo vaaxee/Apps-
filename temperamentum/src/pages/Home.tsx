@@ -85,6 +85,9 @@ export default function Home({ started, done, onStart, onResult }: Props) {
       <h2>Comment répondre</h2>
       <ol>
         <li>
+          Chaque phrase décrit une manière d'être : dites si elle <strong>vous ressemble</strong>, de « pas du tout » à « tout à fait ».
+        </li>
+        <li>
           Répondez d'après votre <strong>premier mouvement naturel</strong>, tel que vous le connaissez depuis des années — non d'après ce
           que vous avez appris à faire par effort, ni d'après votre humeur de cette semaine.
         </li>

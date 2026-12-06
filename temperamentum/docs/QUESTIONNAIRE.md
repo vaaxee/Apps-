@@ -1,10 +1,10 @@
 # Banque de questions
 
-> Fichier généré par `npm run docs` à partir de `src/data/questions.json` (version 1.0.0). Ne pas modifier à la main : éditer `scripts/build-questions.py`.
+> Fichier généré par `npm run docs` à partir de `src/data/questions.json` (version 1.1.0). Ne pas modifier à la main : éditer `scripts/build-questions.py`.
 
-98 questions : 83 énoncés notés sur une échelle de fréquence, 8 situations à choix unique, 7 questions de contexte non notées.
+98 questions : 83 énoncés notés sur une échelle de ressemblance, 8 situations à choix unique, 7 questions de contexte non notées.
 
-Échelle des énoncés : Presque jamais (-2), Rarement (-1), Parfois (0), Souvent (1), Presque toujours (2) ; « Je ne sais pas / cela dépend réellement » n'est pas noté.
+Échelle des énoncés : Pas du tout (-2), Plutôt non (-1), Plus ou moins (0), Plutôt oui (1), Tout à fait (2) ; « Je ne sais pas / cela dépend réellement » n'est pas noté.
 
 Règle de notation d'un énoncé : la valeur de la réponse est multipliée par le poids de chaque tempérament (C bilieux, S sanguin, M mélancolique, P flegmatique). Un poids négatif fait de l'énoncé un item inversé pour ce tempérament. Règle d'une situation : l'option choisie ajoute 2 points au tempérament indiqué. Voir `SCORING.md`.
 

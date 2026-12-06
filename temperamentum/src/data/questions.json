@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "temperaments": [
   "C",
   "S",
@@ -47,23 +47,23 @@
  "scale": [
   {
    "value": -2,
-   "label": "Presque jamais"
+   "label": "Pas du tout"
   },
   {
    "value": -1,
-   "label": "Rarement"
+   "label": "Plutôt non"
   },
   {
    "value": 0,
-   "label": "Parfois"
+   "label": "Plus ou moins"
   },
   {
    "value": 1,
-   "label": "Souvent"
+   "label": "Plutôt oui"
   },
   {
    "value": 2,
-   "label": "Presque toujours"
+   "label": "Tout à fait"
   }
  ],
  "items": [

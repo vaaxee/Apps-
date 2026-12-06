@@ -9,20 +9,20 @@ Le questionnaire situe les réponses d'une personne dans la typologie traditionn
 1. **Partir de la réaction, non des qualités et défauts.** Hock I.III : « il n'est pas sage d'étudier les côtés clairs ou sombres de chaque tempérament pour se les appliquer ; il faut d'abord répondre aux trois questions ». Les critères de réaction (rapidité, durée) reçoivent donc les poids les plus forts et sont repris dans plusieurs contextes.
 2. **Six aspects distingués** : rapidité, intensité, profondeur, durée, persistance des préoccupations, mobilité. Aucun n'est assimilé à un autre ; en particulier la persistance de l'*impression* est séparée de la constance de l'*allure* (cas du flegmatique), et l'intensité *ressentie* de son *expression* (r05 / r06).
 3. **Des conduites, pas des jugements.** Les énoncés décrivent des comportements habituels à la première personne, sans nommer de tempérament ni employer de terme moral (pas de « orgueilleux », « paresseux »). Les items qui, chez Hock, portent une faute (mensonge, cruauté, flirt) ont été écartés : ils mesurent le caractère moral, non le tempérament, et appellent des réponses de convenance.
-4. **Questionnaire original.** Aucune question du questionnaire de Hock n'est reprise telle quelle. Les différences : échelle de fréquence au lieu de oui/non ; un critère par question (Hock en réunit souvent deux ou trois) ; items inversés ; pondération documentée ; pas de clef visible.
+4. **Questionnaire original.** Aucune question du questionnaire de Hock n'est reprise telle quelle. Les différences : échelle de ressemblance à cinq degrés au lieu de oui/non ; un critère par question (Hock en réunit souvent deux ou trois) ; items inversés ; pondération documentée ; pas de clef visible.
 5. **Non-transparence.** Les domaines, non les tempéraments, organisent le parcours ; chaque écran mêle des items des quatre tempéraments ; l'ordre des options des situations varie (huit ordres différents) ; les identifiants et les poids ne sont pas affichés.
 
 ## 3. Structure
 
 | Type | Nombre | Rôle |
 |---|---|---|
-| Énoncés (échelle de fréquence à 5 degrés) | 83 | Corps de la mesure |
+| Énoncés (échelle de ressemblance à 5 degrés) | 83 | Corps de la mesure |
 | Situations (4 conduites, choix unique) | 8 | Croisent deux critères en une scène concrète |
 | Contexte (non noté) | 7 | Caractère acquis, état passager, connaissance de soi, respect de la consigne |
 
 Huit domaines : réactions spontanées ; colère et contrariétés ; joie et enthousiasme ; relations et attachements ; travail et persévérance ; décisions et obstacles ; vie intérieure, mémoire, imagination ; habitudes et vie quotidienne. Le détail, question par question, est dans `QUESTIONNAIRE.md`.
 
-Échelle : *presque jamais, rarement, parfois, souvent, presque toujours*. Une échelle de fréquence convient à des dispositions habituelles et évite l'« accord » abstrait. « Je ne sais pas / cela dépend réellement » est proposé partout et n'est jamais noté — distinct de « parfois », qui est une réponse.
+Échelle : *pas du tout, plutôt non, plus ou moins, plutôt oui, tout à fait* — la phrase me ressemble-t-elle ? La version 1.0 employait une échelle de fréquence (*presque jamais… presque toujours*) ; elle convenait aux énoncés de réaction (« lorsqu'on me blesse, je riposte ») mais non aux énoncés de préférence ou de trait (« je préfère un petit nombre d'amis », « on me dit facile à vivre »), ni aux questions de contexte. L'échelle de ressemblance se lit correctement avec tous. Les valeurs (−2 à 2) et les poids sont inchangés. « Je ne sais pas / cela dépend réellement » est proposé partout et n'est jamais noté — distinct de « parfois », qui est une réponse.
 
 ## 4. Fiabilisation
 
