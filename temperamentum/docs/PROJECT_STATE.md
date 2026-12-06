@@ -4,7 +4,7 @@ Mis à jour le 6 décembre 2026.
 
 - Site : <https://temperamentum.vercel.app>
 - Dépôt : `vaaxee/Apps-`, branche `main`, dossier `temperamentum/` (le dépôt `vaaxee/Thomasaquinas`, branche `claude/nifty-tesla-gj6kdm`, garde l'historique de la construction)
-- Vercel : équipe « Gabriel », projet `temperamentum`, relié à `vaaxee/Apps-` (dossier racine `temperamentum`) : tout commit sur `main` met le site à jour
+- Vercel : équipe « Gabriel », projet `temperamentum`, dossier racine `temperamentum`. Le site en ligne a été déployé depuis `main` de `vaaxee/Apps-`, mais la connexion Git du projet pointe encore sur `vaaxee/Thomasaquinas` : tant qu'elle n'est pas changée (Vercel → projet → Settings → Git), les mises à jour se déploient à la demande, pas automatiquement
 
 ## Phases
 
@@ -24,6 +24,7 @@ Mis à jour le 6 décembre 2026.
 1. **Massmann non consulté.** Sous droits, aucune édition numérique légale : il faut un exemplaire papier (`SOURCES.md` §7).
 2. **Précis de Tanquerey, appendice sur les caractères** : lu en anglais seulement ; les transcriptions françaises libres l'omettent.
 3. **Essais réels** : répondants, iPhone, lecteur d'écran, relecture doctrinale — protocole dans `QA.md` §4.
+4. **Connexion Git de Vercel** à basculer sur `vaaxee/Apps-` pour le déploiement automatique (réglage du tableau de bord, hors de portée des outils de la session).
 
 ## Points levés le 6 décembre 2026
 
@@ -31,7 +32,7 @@ Mis à jour le 6 décembre 2026.
 - Tanquerey, *Synopsis* §116-118 : traduction confrontée au latin.
 - Garrigou-Lagrange : passages relus en français ; citations et numéros de chapitre corrigés.
 - Mixtes de tempéraments opposés : le moteur signale la trace de l'opposé (`SCORING.md` §5).
-- Production : le code est sur `main` du dépôt `vaaxee/Apps-`, auquel Vercel est relié.
+- Production : le code est sur `main` du dépôt `vaaxee/Apps-`, d'où le site est déployé.
 
 ## Reprendre le travail
 
