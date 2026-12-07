@@ -241,6 +241,16 @@ export default function ResultPage({ answers, onRestart, onResume }: Props) {
                 <List items={texts[t].qualities} />
               </div>
             ))}
+            <h3>Un trait de tempérament n'est pas une vertu</h3>
+            <p>
+              Le naturel peut contrefaire la vertu. Faber, après Scaramelli, montre que chaque tempérament se mêle même aux meilleures
+              actions : les vertus gardent le goût du naturel de celui en qui elles habitent (<em>Progrès de l'âme</em>, ch. XII). Rodriguez
+              le dit à qui est né d'humeur facile : « Ce n'est point une vertu que vous ayez acquise, c'est un tempérament avec lequel vous
+              êtes né » (<em>Pratique de la perfection chrétienne</em>, II<sup>e</sup> partie, traité I, ch. XVII).
+            </p>
+            {shown.map((t) => (
+              <p key={t}>{texts[t].counterfeit}</p>
+            ))}
           </section>
 
           <section>
@@ -267,6 +277,14 @@ export default function ResultPage({ answers, onRestart, onResume }: Props) {
               l'empreinte des vertus (<em>Les Trois Âges</em>, II<sup>e</sup> partie, ch. V).
             </p>
             <p>
+              La sensibilité au regard d'autrui demande une prudence particulière. Faber tient la « susceptibilité au sujet de notre
+              réputation » pour un mal commun à tous les tempéraments, qui ôte la paix intérieure (<em>Progrès de l'âme</em>, ch. XIII) ;
+              Rodriguez remarque qu'une tristesse née d'un échec ou d'un manque de reconnaissance vient souvent de l'amour-propre, non de
+              l'humeur (<em>Pratique de la perfection chrétienne</em>, II<sup>e</sup> partie, traité III, ch. XXII). Hock distingue trois
+              formes de cet amour-propre : l'ambition du bilieux, la vanité du sanguin, la crainte de l'humiliation chez le mélancolique. Ce
+              que l'on souffre du jugement des autres renseigne donc moins sur le tempérament que sur la forme qu'y prend l'amour-propre.
+            </p>
+            <p>
               Ce rapport décrit donc un point de départ, non une sentence. Deux personnes du même tempérament peuvent être l'une un saint,
               l'autre le contraire : tout dépend de ce que chacune en fait.
             </p>
@@ -280,6 +298,9 @@ export default function ResultPage({ answers, onRestart, onResume }: Props) {
                 <p>{texts[t].formation.principle}</p>
                 <p className="virtues">
                   <strong>Vertus à cultiver :</strong> {texts[t].formation.virtues.join(' · ')}
+                </p>
+                <p>
+                  <strong>Conseil d'un maître ancien.</strong> {texts[t].director} (<em>Guide ascétique</em>, t. III, n° 42-45.)
                 </p>
                 {k === 0 ? (
                   <>
@@ -297,11 +318,32 @@ export default function ResultPage({ answers, onRestart, onResume }: Props) {
                 )}
               </div>
             ))}
+            <h3>Chercher sa passion dominante</h3>
             <p>
               Garrigou-Lagrange rattache au tempérament le <em>défaut dominant</em> — la pente qui tend à l'emporter sur les autres et qui
-              compromet souvent notre meilleure qualité naturelle. Le reconnaître, puis le combattre par l'examen particulier et la prière,
-              est le premier usage à faire de ce portrait. Ces conseils sont généraux : ils ne remplacent pas un directeur spirituel qui
-              vous connaît.
+              compromet souvent notre meilleure qualité naturelle. Faber le dit de la passion dominante : c'est celle qui est « la plus
+              conforme à tout notre tempérament naturel » et qui exprime le plus notre caractère (<em>Progrès de l'âme</em>, ch. VII). Elle se
+              cache : elle fait passer le vice pour une vertu, et quand on nous en accuse, nous répondons volontiers que c'est le seul défaut
+              que nous n'ayons pas. Faber propose trois moyens de la découvrir :
+            </p>
+            <ol>
+              <li>
+                L'examen de chaque jour, poursuivi longtemps et vérifié dans des circonstances différentes ; et la matière de la confession,
+                qui revient toujours sur trois ou quatre fautes dont il faut chercher la racine commune.
+              </li>
+              <li>
+                Les joies et les tristesses sans cause suffisante : quand elles sont hors de proportion avec ce qui les provoque, elles tiennent
+                souvent à une satisfaction ou à une contrariété de la passion dominante.
+              </li>
+              <li>
+                Les points sensibles : les sujets sur lesquels on se défend toujours, à froid comme à chaud. « La plaie révèle la passion
+                dominante » — à condition de recouper plusieurs signes, car un même symptôme peut venir de passions différentes.
+              </li>
+            </ol>
+            <p>
+              Faber ajoute qu'on est aveugle sur soi : un directeur voit souvent cette passion avant celui qui la porte. La reconnaître, puis la
+              combattre par l'examen particulier et la prière, est le premier usage à faire de ce portrait. Ces conseils sont généraux : ils ne
+              remplacent pas un directeur spirituel qui vous connaît.
             </p>
           </section>
         </>

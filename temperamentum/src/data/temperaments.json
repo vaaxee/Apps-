@@ -58,7 +58,9 @@
         "Dévotion au Cœur doux et humble de Jésus."
       ]
     },
-    "sources": "Hock, ch. II ; Bruehl, I ; Tanquerey, Synopsis II §117 c, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V-VI."
+    "sources": "Hock, ch. II ; Bruehl, I ; Tanquerey, Synopsis II §117 c, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V-VI ; Scaramelli, Guide ascétique, t. III, n° 45 ; Faber, Progrès de l'âme, ch. VII et XII.",
+    "counterfeit": "Le zèle du bilieux tourne aisément à l'amertume : Scaramelli, cité par Faber, le remarque de l'homme spirituel d'humeur irritable. L'énergie naturelle, la fermeté, l'endurance ne sont pas encore la force chrétienne ; elles le deviennent quand elles servent une fin qui n'est pas soi.",
+    "director": "Scaramelli veut pour le bilieux une main ferme mais une reprise calme : une remontrance emportée ne ferait qu'irriter davantage. Il lui fait méditer la douceur et l'humilité du Christ, parler peu de lui-même, ne plus disputer une fois son avis donné, modérer jusqu'à ses pénitences, où il donne volontiers dans l'excès ; et, après une faute, s'humilier plutôt que s'emporter contre soi ou se décourager."
   },
   "S": {
     "name": "Sanguin",
@@ -119,7 +121,9 @@
         "Choisir avec soin ses fréquentations et un conseiller sûr, puisque l'influence s'exerce si aisément."
       ]
     },
-    "sources": "Hock, ch. III ; Bruehl, II ; Tanquerey, Synopsis II §117 a, §118 ; Précis, app. II ; Aumann, ch. 6."
+    "sources": "Hock, ch. III ; Bruehl, II ; Tanquerey, Synopsis II §117 a, §118 ; Précis, app. II ; Aumann, ch. 6 ; Scaramelli, Guide ascétique, t. III, n° 44 ; Faber, Progrès de l'âme, ch. VII et XII.",
+    "counterfeit": "La ferveur sensible, les larmes faciles, la tendresse dans la prière peuvent venir du tempérament plutôt que de la grâce : Faber, après Scaramelli, en fait la remarque à propos du sanguin. Elles ne mesurent ni la piété ni le progrès, et la gaieté naturelle dissipe aisément le recueillement.",
+    "director": "Scaramelli demande pour le sanguin plus d'affabilité que de rigueur : une conduite dure l'éloignerait. Il conseille de lui montrer le chemin du ciel aimable, puis de le détacher peu à peu des vanités et des amitiés trop dispersées, et de le faire entrer progressivement dans une vie plus grave et dans quelque pénitence."
   },
   "M": {
     "name": "Mélancolique",
@@ -180,7 +184,9 @@
         "Cesser de s'occuper des défauts d'autrui et de vouloir que tout aille selon son gré (sainte Thérèse, citée par Hock)."
       ]
     },
-    "sources": "Hock, ch. IV ; Bruehl, II ; Tanquerey, Synopsis II §117 b, §118 ; Précis, app. II ; Aumann, ch. 6."
+    "sources": "Hock, ch. IV ; Bruehl, II ; Tanquerey, Synopsis II §117 b, §118 ; Précis, app. II ; Aumann, ch. 6 ; Scaramelli, Guide ascétique, t. III, n° 42 ; Faber, Progrès de l'âme, ch. VII et XII.",
+    "counterfeit": "Une attention longue et fixe dans la méditation peut tenir à la fixité naturelle de l'esprit plutôt qu'à un recueillement élevé ; et la charité du mélancolique, dit Scaramelli, risque de manquer de bienveillance. La profondeur du sentiment n'est pas encore la vertu.",
+    "director": "Scaramelli demande de conduire le mélancolique par des manières douces et cordiales, « pour ne pas rembrunir encore davantage » son humeur ; de lui apprendre à traiter les idées noires par le mépris plutôt qu'en les examinant ; et de le détourner d'une solitude excessive vers des occupations extérieures et des œuvres de charité, pour que l'esprit ne se fixe pas sur un seul objet à ses dépens."
   },
   "P": {
     "name": "Flegmatique",
@@ -241,7 +247,9 @@
         "Faire le premier pas vers autrui : un service, une marque d'attention par jour."
       ]
     },
-    "sources": "Hock, ch. V ; Bruehl, II ; Tanquerey, Synopsis II §117 d, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V."
+    "sources": "Hock, ch. V ; Bruehl, II ; Tanquerey, Synopsis II §117 d, §118 ; Précis, app. II ; Aumann, ch. 6 ; Garrigou-Lagrange, Trois Âges, IIe partie, ch. V ; Scaramelli, Guide ascétique, t. III, n° 43 ; Faber, Progrès de l'âme, ch. VII et XII.",
+    "counterfeit": "Le calme qui ne s'émeut pas d'une injure peut passer pour de la douceur ou de la patience, alors qu'il n'est qu'un effet du naturel : Faber en donne l'exemple, et Scaramelli demande qu'on ne laisse pas le flegmatique prendre pour une vertu « certaine tranquillité qui n'est qu'un effet naturel ». Le même naturel le rend lent à reprendre autrui.",
+    "director": "Scaramelli conseille de ne pas laisser le flegmatique s'assoupir sans pour autant le surcharger ni le reprendre vivement, car les reproches l'abattraient : lui proposer peu à peu quelques pratiques, réchauffer sa froideur par des motifs d'amour et d'espérance qui « dilatent le cœur », et ne pas lui confier d'emblée de lourdes affaires."
   },
   "combinations": {
     "CS": "Bilieux tempéré de sanguin. L'impression est prompte comme chez le bilieux, mais moins durable. L'orgueil se mêle de vanité ; la colère et l'obstination sont moins fortes. Hock y voit une combinaison très heureuse : l'énergie y gagne de l'aménité.",

@@ -118,10 +118,12 @@ Portée pour le test : c'est une indication descriptive cohérente avec la fixit
 - Les jugements sur « le sexe » ou les nations (Bona, Scaramelli) : sans rapport avec le test, et contraires à son principe de neutralité.
 - Les conseils de mortification corporelle par tempérament (Scaramelli, t. II) : hors du champ du test.
 
-## 8. Pistes d'intégration (non appliquées)
+## 8. Intégration au site (7 décembre 2026)
 
-Aucune question ni aucun poids n'a été modifié : ce dossier ne fonde aucun critère nouveau. Pistes possibles, à décider :
+Aucune question ni aucun poids n'a été modifié : ce dossier ne fonde aucun critère nouveau. Ont été ajoutés :
 
-1. **Page de résultat**, rubrique de formation : ajouter les trois voies de Faber pour découvrir la passion dominante (§ 3), en paraphrase, comme suite naturelle du « défaut dominant » déjà cité d'après Garrigou-Lagrange.
-2. **Précautions** : ajouter « un trait de tempérament n'est pas une vertu » (§ 4), avec Faber, Scaramelli et Rodriguez à l'appui.
-3. **Matrice doctrinale** : citer Scaramelli n° 42-45 en corroboration des portraits (§ 5 de la matrice) et signaler la divergence sur le bilieux (§ 7 de la matrice).
+1. **Page de résultat, « La formation »** : sous-partie « Chercher sa passion dominante », avec les trois moyens de Faber (§ 3), à la suite du défaut dominant de Garrigou-Lagrange ; pour chaque tempérament affiché, le conseil de Scaramelli au directeur (§ 2).
+2. **Page de résultat, « Les qualités naturelles »** : « Un trait de tempérament n'est pas une vertu » (§ 4), avec une remarque propre à chaque tempérament affiché.
+3. **Page de résultat, « Tempérament et caractère »** : paragraphe sur l'estime et la susceptibilité (§ 5).
+4. **Page Méthode** : Scaramelli, Faber et Rodriguez dans la bibliographie ; divergence sur le bilieux dans les limites.
+5. **Matrice doctrinale** : corroboration de Scaramelli (§ 5), mixtes (§ 6), deux divergences (§ 7).

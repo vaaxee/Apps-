@@ -40,6 +40,21 @@ const SOURCES: { ref: string; role: string; links: [string, string][] }[] = [
     links: [['Éditeur', 'https://www.bloomsbury.com/us/spiritual-theology-9780567005052/']],
   },
   {
+    ref: 'Giovanni Battista Scaramelli, S.J., Guide ascétique (Direttorio ascetico), trad. Pascal, Paris, Vivès, 1882, t. III, n° 41-45 ; t. II, n° 425-427.',
+    role: 'Complément ancien : portraits des quatre tempéraments à l\'usage du directeur et manière de conduire chacun ; scrupules et tempérament mélancolique.',
+    links: [['Texte (archive.org)', 'https://archive.org/details/guideasctiqueo03scar']],
+  },
+  {
+    ref: 'Frederick William Faber, Progrès de l\'âme dans la vie spirituelle (Growth in Holiness, 1854), ch. VII, XII, XIII.',
+    role: 'Complément ancien : la passion dominante, conforme au tempérament, et trois moyens de la découvrir ; le tempérament pris pour une vertu ; la susceptibilité au sujet de la réputation. Lu dans l\'original anglais.',
+    links: [['Texte anglais (archive.org)', 'https://archive.org/details/growthinholiness00faberich']],
+  },
+  {
+    ref: 'Alphonse Rodriguez, S.J., Pratique de la perfection chrétienne, IIe partie, traité I, ch. XVII ; traité III, ch. XXII.',
+    role: 'Complément ancien : tempérament heureux et vertu acquise ; la mélancolie née de l\'orgueil.',
+    links: [['Texte (archive.org)', 'https://archive.org/details/pratiquedelaperf03rodr']],
+  },
+  {
     ref: 'Joseph Massmann, Nervousness, Temperament and the Soul.',
     role: 'Ouvrage non consulté : il n\'existe pas, à notre connaissance, d\'édition numérique lisible légalement ; le livre ne se trouve qu\'en librairie (réimpression Roman Catholic Books). Il n\'a fourni aucun critère à cette grille ; la prudence envers l\'état nerveux vient ici de Hock.',
     links: [],
@@ -125,7 +140,12 @@ export default function Method() {
           Les auteurs ne s'accordent pas en tout. Hock et Aumann disent le sanguin vivement ému ; les psychologues cités par Bruehl le
           disent faiblement ému. Hock voit surtout l'inertie du flegmatique ; Bruehl et Tanquerey lui reconnaissent une grande constance.
           Tanquerey nomme « nerveux » un type sensible, intense et instable qui ne se confond pas avec le mélancolique de Hock. La grille
-          suit Hock pour la définition et signale ces écarts dans le rapport.
+          suit Hock pour la définition et signale ces écarts dans le rapport. Scaramelli prête au bilieux un abattement rapide devant
+          l'obstacle, là où Hock souligne sa ténacité : la grille suit Hock.
+        </li>
+        <li>
+          Les traités anciens (Scaramelli, Faber, Rodriguez) ne fournissent aucun critère au questionnaire ; ils servent dans le rapport à
+          corroborer et à guider la formation.
         </li>
         <li>Les conseils de formation sont généraux et ne remplacent pas une direction spirituelle.</li>
       </ul>

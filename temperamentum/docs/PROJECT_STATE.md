@@ -23,8 +23,7 @@ Mis à jour le 6 décembre 2026.
 
 1. **Massmann non consulté.** Sous droits, aucune édition numérique légale : il faut un exemplaire papier (`SOURCES.md` §7).
 2. **Précis de Tanquerey, appendice sur les caractères** : lu en anglais seulement ; les transcriptions françaises libres l'omettent.
-3. **Lectures ascétiques** (`LECTURES_ASCETIQUES.md` §8) : trois pistes d'intégration au site, non appliquées.
-4. **Essais réels** : répondants, iPhone, lecteur d'écran, relecture doctrinale — protocole dans `QA.md` §4.
+3. **Essais réels** : répondants, iPhone, lecteur d'écran, relecture doctrinale — protocole dans `QA.md` §4.
 
 ## Points levés le 6 décembre 2026
 
@@ -36,7 +35,7 @@ Mis à jour le 6 décembre 2026.
 
 ## Ajouts du 7 décembre 2026
 
-- Traités ascétiques du catalogue Saint-Rémi et classiques voisins (31 ouvrages) parcourus en OCR ; passages utiles au test relevés et traduits dans `LECTURES_ASCETIQUES.md`. Rang : complément (`SOURCES.md` §6 bis).
+- Traités ascétiques du catalogue Saint-Rémi et classiques voisins (31 ouvrages) parcourus en OCR ; passages utiles au test relevés et traduits dans `LECTURES_ASCETIQUES.md`. Rang : complément (`SOURCES.md` §6 bis). Intégrés au rapport : passion dominante (Faber), conseils de Scaramelli, « un trait de tempérament n'est pas une vertu », estime et susceptibilité (`LECTURES_ASCETIQUES.md` §8).
 
 ## Reprendre le travail
 

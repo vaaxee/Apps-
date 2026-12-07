@@ -14,6 +14,8 @@ export interface TemperamentText {
   qualities: string[]
   inclinations: string[]
   formation: { principle: string; virtues: string[]; exercises: string[] }
+  counterfeit: string
+  director: string
   sources: string
 }
 
