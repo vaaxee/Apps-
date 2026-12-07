@@ -9,6 +9,7 @@
 | 1 | Hock ; Bruehl | Corpus central : définition par la réaction, typologie, traits, mixtes |
 | 2 | Tanquerey, *Synopsis* II §116-118 | Distinction tempérament / caractère / éducation / habitude ; liberté |
 | 3 | Aumann | Complément descriptif (ouvrage postconciliaire, jamais seule source d'un critère) |
+| 3 bis | Traités ascétiques anciens : Scaramelli, Faber, Rodriguez, Bona, etc. | Complément : corroborations, nuances, divergences (`LECTURES_ASCETIQUES.md`) ; jamais seule source d'un critère |
 | 4 | Garrigou-Lagrange ; Tanquerey, *Précis* | Interprétation ascétique : défaut dominant, formation |
 | 5 | Massmann | Non consulté — aucun usage |
 
@@ -55,6 +56,13 @@
 - Consulté : texte OCR sur archive.org ; ch. 6, sections « The Psychosomatic Structure », « Types of Temperament », « Factors Affecting Character ». Lues en entier.
 - Apport : définition ; description, qualités, défauts et formation des quatre tempéraments ; facteurs du caractère (éducation, milieu, effort personnel). Ces pages reprennent en substance Royo Marín – Aumann, *The Theology of Christian Perfection* (1962).
 - Statut : source complémentaire. Elle confirme Hock sur la définition par la réaction et ajoute quelques traits (le flegmatique « évite les difficultés plutôt que de les attaquer »).
+
+## 6 bis. Traités ascétiques anciens (catalogue Saint-Rémi et classiques voisins)
+
+- Dossier complet : `LECTURES_ASCETIQUES.md` (corpus lu, passages retenus, pistes non appliquées).
+- Éditions : anciennes, libres de droits, lues en OCR (archive.org, Wikisource, bibliotheque-catholique.com, canadienfrancais.org). Faber, *Progrès de l'âme dans la vie spirituelle* : lu dans l'original anglais, *Growth in Holiness* (1855) ; la traduction française n'a pas été trouvée en libre accès.
+- Apport principal : Scaramelli, *Guide ascétique* (Vivès, 1882), t. III, n° 41-45, portraits des quatre tempéraments pour le directeur ; Faber, ch. VII (passion dominante « conforme à tout notre tempérament naturel », trois voies pour la découvrir), ch. XII (le tempérament pris pour une vertu), ch. XIII (susceptibilité au sujet de la réputation) ; Rodriguez, *Pratique de la perfection chrétienne*, IIᵉ partie (tempérament et vertu ; mélancolie née de l'orgueil).
+- Statut : complément. Aucun critère, aucune question ni aucun poids du test n'en dépend.
 
 ## 7. Joseph Massmann, *Nervousness, Temperament and the Soul*
 
