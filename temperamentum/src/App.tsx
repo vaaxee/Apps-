@@ -1,14 +1,17 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { bank } from './data'
+import { score } from './engine/score'
 import type { Answer, Answers } from './engine/types'
+import ExamenParticulier from './pages/ExamenParticulier'
 import Home from './pages/Home'
 import Method from './pages/Method'
+import Passion from './pages/Passion'
 import Quiz from './pages/Quiz'
 import ResultPage from './pages/ResultPage'
 import { clear, load, save } from './storage'
 
-type Route = 'accueil' | 'examen' | 'resultat' | 'methode'
-const ROUTES: Route[] = ['accueil', 'examen', 'resultat', 'methode']
+type Route = 'accueil' | 'examen' | 'resultat' | 'passion' | 'examen-particulier' | 'methode'
+const ROUTES: Route[] = ['accueil', 'examen', 'resultat', 'passion', 'examen-particulier', 'methode']
 
 function readRoute(): Route {
   const h = window.location.hash.replace(/^#\/?/, '') as Route
@@ -19,9 +22,12 @@ export default function App() {
   const [route, setRoute] = useState<Route>(readRoute)
   const [state, setState] = useState(() => load(bank.version) ?? { bankVersion: bank.version, answers: {} as Answers, step: 0, done: false })
 
+  const [preselect, setPreselect] = useState<string | null>(null)
   useEffect(() => {
     const on = () => {
-      setRoute(readRoute())
+      const r = readRoute()
+      setRoute(r)
+      if (r !== 'examen-particulier') setPreselect(null)
       window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', on)
@@ -49,6 +55,14 @@ export default function App() {
   }, [go])
 
   const started = Object.keys(state.answers).length > 0
+  const result = useMemo(() => (state.done ? score(bank, state.answers) : null), [state.done, state.answers])
+  const combat = useCallback(
+    (id: string) => {
+      setPreselect(id)
+      go('examen-particulier')
+    },
+    [go],
+  )
 
   return (
     <div className="page">
@@ -65,6 +79,12 @@ export default function App() {
               Résultat
             </a>
           )}
+          <a href="#/passion" aria-current={route === 'passion' ? 'page' : undefined}>
+            Passion dominante
+          </a>
+          <a href="#/examen-particulier" aria-current={route === 'examen-particulier' ? 'page' : undefined}>
+            Examen particulier
+          </a>
           <a href="#/methode" aria-current={route === 'methode' ? 'page' : undefined}>
             Méthode
           </a>
@@ -77,6 +97,15 @@ export default function App() {
           <Quiz answers={state.answers} step={state.step} onAnswer={answer} onStep={setStep} onFinish={finish} onRestart={restart} />
         )}
         {route === 'resultat' && <ResultPage answers={state.answers} onRestart={restart} onResume={() => go('examen')} />}
+        {route === 'passion' && <Passion onCombat={combat} />}
+        {route === 'examen-particulier' && (
+          <ExamenParticulier
+            key={preselect ?? ''}
+            dominant={result?.dominant ?? null}
+            secondary={result?.secondary ?? null}
+            preselect={preselect}
+          />
+        )}
         {route === 'methode' && <Method />}
       </main>
 

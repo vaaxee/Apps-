@@ -64,7 +64,8 @@ h1:focus {
 }
 .masthead nav {
   display: flex;
-  gap: 1.1rem;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.1rem;
   font-size: 1rem;
 }
 .masthead nav a {
@@ -225,6 +226,11 @@ button {
   border-radius: 2px;
   border: 1px solid var(--rubric);
   font-size: 1.05rem;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
 }
 .primary {
   background: var(--rubric);
@@ -439,6 +445,160 @@ button:disabled {
   font-size: 0.9rem;
   font-style: italic;
   color: var(--ink-2);
+}
+
+/* Examen particulier et passion dominante */
+.picks {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.8rem 0 1rem;
+}
+.pick {
+  display: grid;
+  gap: 0.15rem;
+  text-align: left;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: #fbf8f0;
+}
+.pick span {
+  font-size: 0.92rem;
+  color: var(--ink-2);
+}
+.pick:hover {
+  border-color: var(--rubric);
+}
+.pick.on {
+  background: var(--rubric);
+  border-color: var(--rubric);
+  color: #fff;
+}
+.pick.on span {
+  color: #f3e6e0;
+}
+.field {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.6rem 0 1.2rem;
+}
+.field span {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.field textarea,
+.field select {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: #fbf8f0;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 0.6rem 0.75rem;
+  width: 100%;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 4.5rem;
+}
+.field textarea:focus,
+.field select:focus {
+  border-color: var(--rubric);
+}
+.card {
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+  padding: 0.4rem 1.1rem 0.6rem;
+  margin: 1rem 0 1.5rem;
+}
+.flush {
+  margin-top: 0.2rem;
+}
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.8rem 0 1rem;
+}
+.day {
+  min-height: 2.4rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: #fbf8f0;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+.day.on {
+  background: var(--rubric);
+  border-color: var(--rubric);
+  color: #fff;
+}
+.counter {
+  border-top: 1px solid var(--rule);
+  padding: 0.8rem 0;
+}
+.counter-head {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+.counter-head span {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+.counter-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.4rem;
+}
+.counter-row .secondary {
+  min-width: 3rem;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0.4rem 0.8rem;
+}
+.counter-row output {
+  min-width: 2.2rem;
+  text-align: center;
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.log {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  font-variant-numeric: tabular-nums;
+}
+.log th,
+.log td {
+  text-align: left;
+  padding: 0.35rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.log thead th {
+  font-weight: 400;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+.log tbody th {
+  font-weight: 400;
+  white-space: nowrap;
+}
+.log td:last-child {
+  width: 40%;
+}
+.mini {
+  display: inline-block;
+  height: 0.6rem;
+  background: var(--rubric);
+  margin-right: 0.5rem;
+  vertical-align: middle;
+  max-width: calc(100% - 2.5rem);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 @media (min-width: 40rem) {

@@ -50,9 +50,50 @@ const SOURCES: { ref: string; role: string; links: [string, string][] }[] = [
     links: [['Texte anglais (archive.org)', 'https://archive.org/details/growthinholiness00faberich']],
   },
   {
-    ref: 'Alphonse Rodriguez, S.J., Pratique de la perfection chrétienne, IIe partie, traité I, ch. XVII ; traité III, ch. XXII.',
-    role: 'Complément ancien : tempérament heureux et vertu acquise ; la mélancolie née de l\'orgueil.',
-    links: [['Texte (archive.org)', 'https://archive.org/details/pratiquedelaperf03rodr']],
+    ref: 'Alphonse Rodriguez, S.J., Pratique de la perfection chrétienne, IIe partie, traité I, ch. XVII ; traité III, ch. XXII ; Ire partie, traité VII (de l\'examen).',
+    role: 'Complément ancien : tempérament heureux et vertu acquise ; la mélancolie née de l\'orgueil. Pour l\'examen particulier : choix et division de la matière.',
+    links: [
+      ['Texte, t. III (archive.org)', 'https://archive.org/details/pratiquedelaperf03rodr'],
+      ['Traité de l\'examen, t. II', 'https://archive.org/details/pratiquedelaperf02rodr'],
+    ],
+  },
+  {
+    ref: 'Saint Ignace de Loyola, Exercices spirituels, n° 24-43, trad. P. Jennesseaux.',
+    role: 'Pages « Examen particulier » : méthode des deux comptes quotidiens, comparaison de jour en jour et de semaine en semaine.',
+    links: [['Texte (archive.org, éd. 1913)', 'https://archive.org/details/exercicesspirit00igna']],
+  },
+  {
+    ref: 'Luis de La Palma, S.J., A Treatise on the Particular Examen of Conscience, Londres, Burns & Oates, 1873, ch. XI-XVII et appendice.',
+    role: 'Choisir la matière de l\'examen particulier et diviser un vice en parties, à combattre une à une.',
+    links: [['Texte anglais (archive.org)', 'https://archive.org/details/atreatiseonthepa00palmuoft']],
+  },
+  {
+    ref: 'Louis Tronson, Examens particuliers sur divers sujets, propres aux ecclésiastiques et à toutes les personnes qui veulent s\'avancer dans la perfection, t. II.',
+    role: 'Modèle des questions minutieuses de l\'examen particulier (charité envers le prochain, humilité, orgueil, vanité, mortification des passions, patience, oisiveté, tiédeur). Questions résumées, non citées.',
+    links: [
+      ['T. II, éd. 1730 (archive.org)', 'https://archive.org/details/bub_gb_UaNcl1dVrOAC'],
+      ['T. II, éd. 1811 (Google Livres)', 'https://books.google.com/books?id=G8c9AAAAIAAJ'],
+    ],
+  },
+  {
+    ref: 'Léopold Beaudenom, Pratique progressive de la confession et de la direction, t. I (trad. anglaise Spiritual Progress, 1912).',
+    role: 'Sujets d\'examen particulier pour les fidèles : « je m\'observerai sur… / je prendrai le moyen de… », avec compte du soir.',
+    links: [['Texte anglais (archive.org)', 'https://archive.org/details/spiritualprogres01spiruoft']],
+  },
+  {
+    ref: 'Manuel du chrétien, Toulouse, 1793 (réimpr. Québec, 1813), remèdes généraux et particuliers.',
+    role: 'Remèdes contre la colère, l\'envie, la médisance, l\'intempérance, la paresse, le respect humain ; examen particulier et pénitences conditionnelles pour les laïcs.',
+    links: [['Texte (archive.org)', 'https://archive.org/details/manuelduchrtieno00unse']],
+  },
+  {
+    ref: 'Louis de Grenade, O.P., Guide des pécheurs, l. II, Ire partie, ch. IV-XI.',
+    role: 'Remèdes contre les vices capitaux, la médisance et la raillerie.',
+    links: [['Texte (archive.org, éd. 1852)', 'https://archive.org/details/guidedespcheur00luis']],
+  },
+  {
+    ref: 'Saint François de Sales, Introduction à la vie dévote, Ve partie, ch. III-VII.',
+    role: 'Page « Passion dominante » : l\'examen des affections (amour, haine, désir, crainte, espérance, tristesse, joie).',
+    links: [['Texte (archive.org, éd. 1909)', 'https://archive.org/details/introductionlavi00fran']],
   },
   {
     ref: 'Joseph Massmann, Nervousness, Temperament and the Soul.',
@@ -144,10 +185,15 @@ export default function Method() {
           l'obstacle, là où Hock souligne sa ténacité : la grille suit Hock.
         </li>
         <li>
-          Les traités anciens (Scaramelli, Faber, Rodriguez) ne fournissent aucun critère au questionnaire ; ils servent dans le rapport à
-          corroborer et à guider la formation.
+          Les traités anciens (Scaramelli, Faber, Rodriguez, et les livres d'examen) ne fournissent aucun critère au questionnaire ; ils servent dans le rapport à
+          corroborer et à guider la formation, et nourrissent les pages « Passion dominante » et « Examen particulier ».
         </li>
         <li>Les conseils de formation sont généraux et ne remplacent pas une direction spirituelle.</li>
+        <li>
+          Dans la page « Examen particulier », les défauts proposés d'après le résultat sont les pentes que Hock décrit pour chaque
+          tempérament : une suggestion de lecture, jamais l'attribution d'une faute. Le compte des chutes n'est ni une mesure de la valeur
+          morale, ni un indice de culpabilité.
+        </li>
       </ul>
 
       <h2>Vie privée</h2>

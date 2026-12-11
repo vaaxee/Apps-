@@ -40,3 +40,12 @@ Mis à jour le 6 décembre 2026.
 ## Reprendre le travail
 
 Lire `CLAUDE.md`, puis ce fichier. Toute modification d'une question passe par `scripts/build-questions.py` (voir les règles dans `CLAUDE.md`).
+
+
+## Ajouts du 11 décembre 2026
+
+- Nouvelles pages **Passion dominante** (`#/passion`) et **Examen particulier** (`#/examen-particulier`), liées depuis l'accueil, le rapport et la navigation. Détails et sources : `docs/EXAMEN_PARTICULIER.md` ; recherche des livres : `docs/EXAMENS_SOURCES.md`.
+- Carnet d'examen particulier à la manière de saint Ignace : un défaut, une partie, deux comptes par jour, comparaison jour par jour et semaine par semaine, archives. Stocké dans `localStorage`.
+- 23 défauts (`src/data/defauts.ts`) : questions et moyens résumés d'après Tronson, La Palma, Beaudenom, le *Manuel du chrétien*, Grenade et François de Sales ; suggestions d'après les pentes de Hock.
+- Pas de mode « regard d'un proche » (écarté par l'utilisateur).
+- Grille et moteur inchangés (version 1.1.0). Tests : 51.

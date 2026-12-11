@@ -37,3 +37,25 @@ export function clear(): void {
     // rien à effacer
   }
 }
+
+/** Autres carnets (examen particulier, passion dominante) : même règle, rien ne sort du navigateur. */
+export function loadKey(key: string): unknown {
+  try {
+    const raw = localStorage.getItem(key)
+    return raw ? JSON.parse(raw) : null
+  } catch {
+    return null
+  }
+}
+
+export function saveKey(key: string, value: unknown): void {
+  try {
+    if (value === null) localStorage.removeItem(key)
+    else localStorage.setItem(key, JSON.stringify(value))
+  } catch {
+    // stockage indisponible : la page reste utilisable sans mémoire
+  }
+}
+
+export const KEY_EXAMEN = 'temperamentum.examen-particulier.v1'
+export const KEY_PASSION = 'temperamentum.passion.v1'

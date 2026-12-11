@@ -109,6 +109,13 @@ export default function Home({ started, done, onStart, onResult }: Props) {
         volonté en ont fait. L'examen ne mesure ni votre vertu ni vos fautes, et ses indices ne sont pas des probabilités : ils situent vos
         réponses dans une grille tirée d'auteurs spirituels, qui n'a pas la validation d'un test psychologique moderne.
       </p>
+
+      <h2>Après l'examen</h2>
+      <p>
+        Le tempérament dit d'où l'on part. Deux pages aident à aller plus loin : <a href="#/passion">chercher sa passion dominante</a>, avec
+        les indices de Faber et l'examen des affections de saint François de Sales ; puis la combattre par{' '}
+        <a href="#/examen-particulier">l'examen particulier</a> de saint Ignace, avec un carnet de deux comptes par jour.
+      </p>
       <div className="actions">
         <button className="primary" onClick={onStart}>
           {started && !done ? "Reprendre l'examen" : "Commencer l'examen"}

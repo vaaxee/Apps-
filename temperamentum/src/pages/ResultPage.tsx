@@ -345,6 +345,14 @@ export default function ResultPage({ answers, onRestart, onResume }: Props) {
               combattre par l'examen particulier et la prière, est le premier usage à faire de ce portrait. Ces conseils sont généraux : ils ne
               remplacent pas un directeur spirituel qui vous connaît.
             </p>
+            <div className="actions no-print">
+              <a className="primary button" href="#/passion">
+                Chercher ma passion dominante
+              </a>
+              <a className="secondary button" href="#/examen-particulier">
+                Commencer un examen particulier
+              </a>
+            </div>
           </section>
         </>
       )}
